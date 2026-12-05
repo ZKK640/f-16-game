@@ -1,0 +1,2312 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		4A5CD56C349B06FFEAD0C7C1 /* ALL_BUILD */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 5C93BA31564B4CE3A153BA91 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */;
+			buildPhases = (
+				93A2B55ECF5875C37059B35A /* Generate CMakeFiles/ALL_BUILD */,
+			);
+			dependencies = (
+				4B291E6546BD4F1DB0B3AFF2 /* PBXTargetDependency */,
+				0C10CFD8E34842FDABFFAE28 /* PBXTargetDependency */,
+				F0DE065C358244AF8828BF45 /* PBXTargetDependency */,
+				F24BFD0AFD7048B28C842BF4 /* PBXTargetDependency */,
+				241B92D240E047479A1341D1 /* PBXTargetDependency */,
+				8BD041B3003048AF9588ABD5 /* PBXTargetDependency */,
+				B91E4429CBAA49809E40C856 /* PBXTargetDependency */,
+				4554363EF1114E97A64604E3 /* PBXTargetDependency */,
+			);
+			name = ALL_BUILD;
+			productName = ALL_BUILD;
+		};
+		925E77830126FFA661614DB6 /* ZERO_CHECK */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = C516AE709050414C8C997C31 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */;
+			buildPhases = (
+				653B4EE386968F8FE2A39174 /* Generate CMakeFiles/ZERO_CHECK */,
+			);
+			dependencies = (
+			);
+			name = ZERO_CHECK;
+			productName = ZERO_CHECK;
+		};
+		D52D4F42F9913C3A0CEFD685 /* RUN_TESTS */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 9F1B3B97D0904E3A902C3127 /* Build configuration list for PBXAggregateTarget "RUN_TESTS" */;
+			buildPhases = (
+				003C8D08B0008F35F218E126 /* CMake PostBuild Rules */,
+			);
+			dependencies = (
+			);
+			name = RUN_TESTS;
+			productName = RUN_TESTS;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		00CDA1FEA56B461489D6BF81 /* /Users/zhangyuanhui/Game/src/core/util.c */ = {isa = PBXBuildFile; fileRef = 5B6BC8805E84451893A6F13B /* /Users/zhangyuanhui/Game/src/core/util.c */; };
+		09D0A609F13742A498EBE166 /* /Users/zhangyuanhui/Game/src/physics/gear.c */ = {isa = PBXBuildFile; fileRef = B8ADB7D7F1FA45E6A90B93BF /* /Users/zhangyuanhui/Game/src/physics/gear.c */; };
+		0A4CABD5E5A147628DBD59C7 /* /Users/zhangyuanhui/Game/src/model/model_gltf.c */ = {isa = PBXBuildFile; fileRef = 3B138E34F9BD43C18E847D8E /* /Users/zhangyuanhui/Game/src/model/model_gltf.c */; };
+		0E750C24BFFE46F2BC8B4E1C /* /Users/zhangyuanhui/Game/src/core/stick.c */ = {isa = PBXBuildFile; fileRef = AB8B79C4AC48466FA26272FD /* /Users/zhangyuanhui/Game/src/core/stick.c */; };
+		20CD8EAE81584EDC8980933A /* /Users/zhangyuanhui/Game/src/physics/trim.c */ = {isa = PBXBuildFile; fileRef = 8D852C3AF3C344BDA83AD2DB /* /Users/zhangyuanhui/Game/src/physics/trim.c */; };
+		277F059B37D040DE971F5E2A /* /Users/zhangyuanhui/Game/src/physics/fcs.c */ = {isa = PBXBuildFile; fileRef = 98FEBC99EEB7440191814C31 /* /Users/zhangyuanhui/Game/src/physics/fcs.c */; };
+		2BFAC411BB614E9CA106905F /* /Users/zhangyuanhui/Game/tools/probe_input.c */ = {isa = PBXBuildFile; fileRef = E73DE4309B0C45508A38AF32 /* /Users/zhangyuanhui/Game/tools/probe_input.c */; };
+		31FC3479BB0A46B08577FE1B /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework */ = {isa = PBXBuildFile; fileRef = 8F987E844FD1480F8E543593 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework */; };
+		32604C1029CD4B29BE3231C5 /* /Users/zhangyuanhui/Game/src/physics/engine.c */ = {isa = PBXBuildFile; fileRef = 06C9AEAFD08C4182917E75DE /* /Users/zhangyuanhui/Game/src/physics/engine.c */; };
+		42D05B22A9654F45A9BF0C22 /* /Users/zhangyuanhui/Game/tests/handling_test.c */ = {isa = PBXBuildFile; fileRef = 492EC8AF3EFF45789BFE9E65 /* /Users/zhangyuanhui/Game/tests/handling_test.c */; };
+		4340066B1E2C42DE939E256B /* /Users/zhangyuanhui/Game/src/render/hud.c */ = {isa = PBXBuildFile; fileRef = E48D4BBAC32C4F60BEB5D451 /* /Users/zhangyuanhui/Game/src/render/hud.c */; };
+		440272B408A7446DA3B7861A /* /Users/zhangyuanhui/Game/src/world/scatter.c */ = {isa = PBXBuildFile; fileRef = 00411D52CFB04261871DD335 /* /Users/zhangyuanhui/Game/src/world/scatter.c */; };
+		473A66B63F414C709A98EB76 /* /Users/zhangyuanhui/Game/src/render/navmap.c */ = {isa = PBXBuildFile; fileRef = 0B4604F5E8DB4250B27A6CF6 /* /Users/zhangyuanhui/Game/src/render/navmap.c */; };
+		47B714BC92534AC59A5315EC /* /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist */ = {isa = PBXBuildFile; fileRef = 7821708CFABD43D4ACEF76F7 /* /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist */; };
+		4952A1F5C6D34CB58E415143 /* /Users/zhangyuanhui/Game/src/world/heightfield.c */ = {isa = PBXBuildFile; fileRef = ECBFAD9229894DB4A27DAAF8 /* /Users/zhangyuanhui/Game/src/world/heightfield.c */; };
+		4E178EFAC5574E3D8FCC3090 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = EC1A8AF9D050490DB3A33E9A /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		574224F0ED254DA1B670F60D /* /Users/zhangyuanhui/Game/src/main.c */ = {isa = PBXBuildFile; fileRef = AD29E4822673485DACCD933D /* /Users/zhangyuanhui/Game/src/main.c */; };
+		579FAE8E910B495EA4606BE3 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 61D0671949E54290ABBA4F99 /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		57C00CF4FC4E4F5D87274A19 /* /Users/zhangyuanhui/Game/src/render/camera.c */ = {isa = PBXBuildFile; fileRef = 5E35E159F57B4E0B81FA6566 /* /Users/zhangyuanhui/Game/src/render/camera.c */; };
+		58EDD4923C684B20AB3171FC /* /Users/zhangyuanhui/Game/src/render/shader.c */ = {isa = PBXBuildFile; fileRef = 1F4EC8C8FF3343C88EF77CE8 /* /Users/zhangyuanhui/Game/src/render/shader.c */; };
+		5AE7EF0945F24E40B0B62040 /* /Users/zhangyuanhui/Game/tests/touch_test.c */ = {isa = PBXBuildFile; fileRef = BD5D94635484443FBCA1892A /* /Users/zhangyuanhui/Game/tests/touch_test.c */; };
+		5C5BC38A3265435492D7FC7D /* /Users/zhangyuanhui/Game/src/core/touch.c */ = {isa = PBXBuildFile; fileRef = 60F075EE1F9647B09D771936 /* /Users/zhangyuanhui/Game/src/core/touch.c */; };
+		5CE9735D32604E14B6CED121 /* /Users/zhangyuanhui/Game/tests/combat_test.c */ = {isa = PBXBuildFile; fileRef = 74EF40B785B54364A89C3AF0 /* /Users/zhangyuanhui/Game/tests/combat_test.c */; };
+		611C9474F653476AA9AEFE02 /* /Users/zhangyuanhui/Game/src/render/renderer.c */ = {isa = PBXBuildFile; fileRef = 712BE519ACE34EFD97753CB1 /* /Users/zhangyuanhui/Game/src/render/renderer.c */; };
+		6F7275297D91464298AA8CEC /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 7AD288C0F2EA464EB8A42BA5 /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		72EFE305EBF94450934D5087 /* /Users/zhangyuanhui/Game/src/core/touch.c */ = {isa = PBXBuildFile; fileRef = 51AB7B4AB2C24006903760BA /* /Users/zhangyuanhui/Game/src/core/touch.c */; };
+		7D36FC7290CE4E1B865D76EB /* /Users/zhangyuanhui/Game/src/core/input.c */ = {isa = PBXBuildFile; fileRef = 975444E34C744F4792A5D05C /* /Users/zhangyuanhui/Game/src/core/input.c */; };
+		9549F83C9D634313B1C93EA2 /* /Users/zhangyuanhui/Game/src/physics/atmosphere.c */ = {isa = PBXBuildFile; fileRef = 47D9DE2519F84B879182FDB0 /* /Users/zhangyuanhui/Game/src/physics/atmosphere.c */; };
+		9ACA4BEFA0524B4293CAE17E /* /Users/zhangyuanhui/Game/src/world/terrain.c */ = {isa = PBXBuildFile; fileRef = 254A8BB09803412D979D0F68 /* /Users/zhangyuanhui/Game/src/world/terrain.c */; };
+		9E28B9698B73493EB52FB7C9 /* /Users/zhangyuanhui/Game/src/physics/aero_f16.c */ = {isa = PBXBuildFile; fileRef = 784BE5D95CCA4CC080D210D6 /* /Users/zhangyuanhui/Game/src/physics/aero_f16.c */; };
+		A0B12A39B2B94E5DAC65D4E2 /* /Users/zhangyuanhui/Game/src/render/effects.c */ = {isa = PBXBuildFile; fileRef = 2E8A4032043E48EFA18630A8 /* /Users/zhangyuanhui/Game/src/render/effects.c */; };
+		AA9B45DB7EEA456FA25D7FA3 /* /Users/zhangyuanhui/Game/src/physics/turbulence.c */ = {isa = PBXBuildFile; fileRef = 5F985AD036104302A1EC5E8D /* /Users/zhangyuanhui/Game/src/physics/turbulence.c */; };
+		AC73295AA59A490AB7E2F0C1 /* /Users/zhangyuanhui/Game/src/combat/ai.c */ = {isa = PBXBuildFile; fileRef = 07106EF7C032418CA42BB55A /* /Users/zhangyuanhui/Game/src/combat/ai.c */; };
+		BA89E8A864814C99B096CA3A /* /Users/zhangyuanhui/Game/src/physics/aero_extra.c */ = {isa = PBXBuildFile; fileRef = 1252D2E9409742F49620D0FD /* /Users/zhangyuanhui/Game/src/physics/aero_extra.c */; };
+		C17B3C02278C454C8F91D85E /* /Users/zhangyuanhui/Game/tests/flight_test.c */ = {isa = PBXBuildFile; fileRef = 8EA0A3EEBBAE4856A711FD98 /* /Users/zhangyuanhui/Game/tests/flight_test.c */; };
+		C57845A440174DB388498766 /* /Users/zhangyuanhui/Game/src/core/stick.c */ = {isa = PBXBuildFile; fileRef = 741BC4DFB1414253B40087C1 /* /Users/zhangyuanhui/Game/src/core/stick.c */; };
+		CD9ED6A154BF4028A55093F9 /* /Users/zhangyuanhui/Game/src/combat/combat.c */ = {isa = PBXBuildFile; fileRef = B3162F722E474B79B3C34CDE /* /Users/zhangyuanhui/Game/src/combat/combat.c */; };
+		CE858CF6695F47448CCC92C3 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = 8E687960FA1948958571380F /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		D3F47C2A5EDB43C29FEEBF94 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = E8057E8BD8974720BB5BC209 /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		D6720247D149489EB9943355 /* /Users/zhangyuanhui/Game/vendor/vendor_impl.c */ = {isa = PBXBuildFile; fileRef = 1E3C1BCFB8F140898809B14D /* /Users/zhangyuanhui/Game/vendor/vendor_impl.c */; };
+		DB59084F7DA04D368700488D /* /Users/zhangyuanhui/Game/src/physics/rigidbody.c */ = {isa = PBXBuildFile; fileRef = E74FAD96202B4086A7542FE6 /* /Users/zhangyuanhui/Game/src/physics/rigidbody.c */; };
+		DF1ADC923F244D75AFF37653 /* /Users/zhangyuanhui/Game/src/physics/flightmodel.c */ = {isa = PBXBuildFile; fileRef = AD6433250B7843F69B460108 /* /Users/zhangyuanhui/Game/src/physics/flightmodel.c */; };
+		E462A6420FC8421985A20136 /* /Users/zhangyuanhui/Game/src/combat/weapon.c */ = {isa = PBXBuildFile; fileRef = 796B9D1984F34EC09BF2B771 /* /Users/zhangyuanhui/Game/src/combat/weapon.c */; };
+		EE6B789B301549F0B3990F1B /* /Users/zhangyuanhui/Game/src/render/sky.c */ = {isa = PBXBuildFile; fileRef = 7517F1A6374C4334B55C47DC /* /Users/zhangyuanhui/Game/src/render/sky.c */; };
+		EFAC0BCA41D34B629F3D3A9A /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = A59FE30F1677483B91B32348 /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+		F2F3870C5D454AD89E680307 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXBuildFile; fileRef = FBC6704BA7AE4202856B76D7 /* /Users/zhangyuanhui/Game/CMakeLists.txt */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXBuildStyle section */
+		B8E1C1D4130B4B34A4622B8E /* Debug */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Debug;
+		};
+		BBD44925D6424F4C914752F1 /* Release */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = Release;
+		};
+		C9B349406ACA4BE89AFD5518 /* RelWithDebInfo */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = RelWithDebInfo;
+		};
+		FAB5F84CBF1C4607BDA66442 /* MinSizeRel */ = {
+			isa = PBXBuildStyle;
+			buildSettings = {
+				COPY_PHASE_STRIP = NO;
+			};
+			name = MinSizeRel;
+		};
+/* End PBXBuildStyle section */
+
+/* Begin PBXContainerItemProxy section */
+		08324F4BBB39425A96D4DDA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		1FB438DD509E400280ABEC03 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		46C202EDCE804C97965FA598 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73554113526DB9864C60F885;
+			remoteInfo = abphys;
+		};
+		59881302EBC44FAEA8C45E62 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		59C6D04AE0834953997ED66E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		8DCA7A0180CB4D458E000A19 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		93449C6F5E7842D2B4FA94CD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5E0E300A3E3C7C77EB4F2F1D;
+			remoteInfo = flight_test;
+		};
+		9CACBFB5FF29426684A7075A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C044402070A57E139C652115;
+			remoteInfo = handling_test;
+		};
+		A1449B5EA21F40A3BD623FB7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73554113526DB9864C60F885;
+			remoteInfo = abphys;
+		};
+		A290963538C9432DA698C9F8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FAF6D379120972524180A528;
+			remoteInfo = afterburner;
+		};
+		A8D52CEEC484438FA9D5222B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		B12FFE6CD5374C7FB4FF9657 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		D60DEECDC0E145179DCA1AC6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4107C8DC13078352C13C241E;
+			remoteInfo = combat_test;
+		};
+		D9FDF18E042F43468E85CE74 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 61F082EC4A1D87415C57D142;
+			remoteInfo = probe_input;
+		};
+		DD0C8593981646B7BD1ABE00 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 28E4A2E245D5BA6DDBC77A45;
+			remoteInfo = touch_test;
+		};
+		DF779F41C1A64E518F9335B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 925E77830126FFA661614DB6;
+			remoteInfo = ZERO_CHECK;
+		};
+		E01B69D99394405499DEEACB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73554113526DB9864C60F885;
+			remoteInfo = abphys;
+		};
+		F2E16EFAC2344F2F801EED9B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73554113526DB9864C60F885;
+			remoteInfo = abphys;
+		};
+		F827FCC3353A436DB1A5A706 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8D3EA0DE5F8492899429503 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 73554113526DB9864C60F885;
+			remoteInfo = abphys;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00411D52CFB04261871DD335 /* /Users/zhangyuanhui/Game/src/world/scatter.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = scatter.c; path = src/world/scatter.c; sourceTree = SOURCE_ROOT; };
+		06C9AEAFD08C4182917E75DE /* /Users/zhangyuanhui/Game/src/physics/engine.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = engine.c; path = src/physics/engine.c; sourceTree = SOURCE_ROOT; };
+		07106EF7C032418CA42BB55A /* /Users/zhangyuanhui/Game/src/combat/ai.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = ai.c; path = src/combat/ai.c; sourceTree = SOURCE_ROOT; };
+		0B4604F5E8DB4250B27A6CF6 /* /Users/zhangyuanhui/Game/src/render/navmap.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = navmap.c; path = src/render/navmap.c; sourceTree = SOURCE_ROOT; };
+		1252D2E9409742F49620D0FD /* /Users/zhangyuanhui/Game/src/physics/aero_extra.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = aero_extra.c; path = src/physics/aero_extra.c; sourceTree = SOURCE_ROOT; };
+		1E3C1BCFB8F140898809B14D /* /Users/zhangyuanhui/Game/vendor/vendor_impl.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = vendor_impl.c; path = vendor/vendor_impl.c; sourceTree = SOURCE_ROOT; };
+		1F4EC8C8FF3343C88EF77CE8 /* /Users/zhangyuanhui/Game/src/render/shader.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = shader.c; path = src/render/shader.c; sourceTree = SOURCE_ROOT; };
+		254A8BB09803412D979D0F68 /* /Users/zhangyuanhui/Game/src/world/terrain.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = terrain.c; path = src/world/terrain.c; sourceTree = SOURCE_ROOT; };
+		2E8A4032043E48EFA18630A8 /* /Users/zhangyuanhui/Game/src/render/effects.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = effects.c; path = src/render/effects.c; sourceTree = SOURCE_ROOT; };
+		3230E56B618C471BB8755F00 /* combat_test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = combat_test; sourceTree = BUILT_PRODUCTS_DIR; };
+		3538F0461E5B44E59A0AB4DE /* flight_test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = flight_test; sourceTree = BUILT_PRODUCTS_DIR; };
+		3B138E34F9BD43C18E847D8E /* /Users/zhangyuanhui/Game/src/model/model_gltf.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = model_gltf.c; path = src/model/model_gltf.c; sourceTree = SOURCE_ROOT; };
+		4721CD65E3B645DF981761F7 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		47D9DE2519F84B879182FDB0 /* /Users/zhangyuanhui/Game/src/physics/atmosphere.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = atmosphere.c; path = src/physics/atmosphere.c; sourceTree = SOURCE_ROOT; };
+		492EC8AF3EFF45789BFE9E65 /* /Users/zhangyuanhui/Game/tests/handling_test.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = handling_test.c; path = tests/handling_test.c; sourceTree = SOURCE_ROOT; };
+		51AB7B4AB2C24006903760BA /* /Users/zhangyuanhui/Game/src/core/touch.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = touch.c; path = src/core/touch.c; sourceTree = SOURCE_ROOT; };
+		5B6BC8805E84451893A6F13B /* /Users/zhangyuanhui/Game/src/core/util.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = util.c; path = src/core/util.c; sourceTree = SOURCE_ROOT; };
+		5E35E159F57B4E0B81FA6566 /* /Users/zhangyuanhui/Game/src/render/camera.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = camera.c; path = src/render/camera.c; sourceTree = SOURCE_ROOT; };
+		5F985AD036104302A1EC5E8D /* /Users/zhangyuanhui/Game/src/physics/turbulence.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = turbulence.c; path = src/physics/turbulence.c; sourceTree = SOURCE_ROOT; };
+		60F075EE1F9647B09D771936 /* /Users/zhangyuanhui/Game/src/core/touch.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = touch.c; path = src/core/touch.c; sourceTree = SOURCE_ROOT; };
+		61D0671949E54290ABBA4F99 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		712BE519ACE34EFD97753CB1 /* /Users/zhangyuanhui/Game/src/render/renderer.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = renderer.c; path = src/render/renderer.c; sourceTree = SOURCE_ROOT; };
+		741BC4DFB1414253B40087C1 /* /Users/zhangyuanhui/Game/src/core/stick.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = stick.c; path = src/core/stick.c; sourceTree = SOURCE_ROOT; };
+		74EB262D3979481FBCF0D053 /* touch_test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = touch_test; sourceTree = BUILT_PRODUCTS_DIR; };
+		74EF40B785B54364A89C3AF0 /* /Users/zhangyuanhui/Game/tests/combat_test.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = combat_test.c; path = tests/combat_test.c; sourceTree = SOURCE_ROOT; };
+		7517F1A6374C4334B55C47DC /* /Users/zhangyuanhui/Game/src/render/sky.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = sky.c; path = src/render/sky.c; sourceTree = SOURCE_ROOT; };
+		7821708CFABD43D4ACEF76F7 /* /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist */ = {isa = PBXFileReference; explicitFileType = sourcecode.text.plist; fileEncoding = 4; name = Info.plist; path = build/CMakeFiles/afterburner.dir/Info.plist; sourceTree = SOURCE_ROOT; };
+		784BE5D95CCA4CC080D210D6 /* /Users/zhangyuanhui/Game/src/physics/aero_f16.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = aero_f16.c; path = src/physics/aero_f16.c; sourceTree = SOURCE_ROOT; };
+		796B9D1984F34EC09BF2B771 /* /Users/zhangyuanhui/Game/src/combat/weapon.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = weapon.c; path = src/combat/weapon.c; sourceTree = SOURCE_ROOT; };
+		7AD288C0F2EA464EB8A42BA5 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		8A907D7BDE8A4138B810FE7D /* handling_test */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = handling_test; sourceTree = BUILT_PRODUCTS_DIR; };
+		8D852C3AF3C344BDA83AD2DB /* /Users/zhangyuanhui/Game/src/physics/trim.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = trim.c; path = src/physics/trim.c; sourceTree = SOURCE_ROOT; };
+		8E687960FA1948958571380F /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		8EA0A3EEBBAE4856A711FD98 /* /Users/zhangyuanhui/Game/tests/flight_test.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = flight_test.c; path = tests/flight_test.c; sourceTree = SOURCE_ROOT; };
+		8F987E844FD1480F8E543593 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = wrapper.framework; name = OpenGL.framework; path = /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework; sourceTree = "<absolute>"; };
+		975444E34C744F4792A5D05C /* /Users/zhangyuanhui/Game/src/core/input.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = input.c; path = src/core/input.c; sourceTree = SOURCE_ROOT; };
+		98FEBC99EEB7440191814C31 /* /Users/zhangyuanhui/Game/src/physics/fcs.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = fcs.c; path = src/physics/fcs.c; sourceTree = SOURCE_ROOT; };
+		9E376D24AE68471F8979E8FA /* abphys */ = {isa = PBXFileReference; explicitFileType = archive.ar; path = libabphys.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A59FE30F1677483B91B32348 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		AB8B79C4AC48466FA26272FD /* /Users/zhangyuanhui/Game/src/core/stick.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = stick.c; path = src/core/stick.c; sourceTree = SOURCE_ROOT; };
+		AD29E4822673485DACCD933D /* /Users/zhangyuanhui/Game/src/main.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = main.c; path = src/main.c; sourceTree = SOURCE_ROOT; };
+		AD47D5527C2A49EA9E66B537 /* probe_input */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = probe_input; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD6433250B7843F69B460108 /* /Users/zhangyuanhui/Game/src/physics/flightmodel.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = flightmodel.c; path = src/physics/flightmodel.c; sourceTree = SOURCE_ROOT; };
+		B3162F722E474B79B3C34CDE /* /Users/zhangyuanhui/Game/src/combat/combat.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = combat.c; path = src/combat/combat.c; sourceTree = SOURCE_ROOT; };
+		B8ADB7D7F1FA45E6A90B93BF /* /Users/zhangyuanhui/Game/src/physics/gear.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = gear.c; path = src/physics/gear.c; sourceTree = SOURCE_ROOT; };
+		BD5D94635484443FBCA1892A /* /Users/zhangyuanhui/Game/tests/touch_test.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = touch_test.c; path = tests/touch_test.c; sourceTree = SOURCE_ROOT; };
+		BE3E667DF0244C2C8E76C1C3 /* afterburner */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; path = afterburner; sourceTree = BUILT_PRODUCTS_DIR; };
+		E48D4BBAC32C4F60BEB5D451 /* /Users/zhangyuanhui/Game/src/render/hud.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = hud.c; path = src/render/hud.c; sourceTree = SOURCE_ROOT; };
+		E73DE4309B0C45508A38AF32 /* /Users/zhangyuanhui/Game/tools/probe_input.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = probe_input.c; path = tools/probe_input.c; sourceTree = SOURCE_ROOT; };
+		E74FAD96202B4086A7542FE6 /* /Users/zhangyuanhui/Game/src/physics/rigidbody.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = rigidbody.c; path = src/physics/rigidbody.c; sourceTree = SOURCE_ROOT; };
+		E8057E8BD8974720BB5BC209 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		EC1A8AF9D050490DB3A33E9A /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+		ECBFAD9229894DB4A27DAAF8 /* /Users/zhangyuanhui/Game/src/world/heightfield.c */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.c; fileEncoding = 4; name = heightfield.c; path = src/world/heightfield.c; sourceTree = SOURCE_ROOT; };
+		FBC6704BA7AE4202856B76D7 /* /Users/zhangyuanhui/Game/CMakeLists.txt */ = {isa = PBXFileReference; explicitFileType = sourcecode.text; fileEncoding = 4; name = CMakeLists.txt; path = CMakeLists.txt; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0502C245841948E08460EDC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		69D5D1F59E1B42DDA7EA664F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		71870BD0563B4DEBB418E969 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9F53DDDCC7FF44BAB7586533 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C06DD5445EFC4D0AA3611967 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC33F01E0CFA43579CCA32BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D5F029031D3E4EF9BE8A19E0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0045A966AD1B46F7B2EFFA26 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				51AB7B4AB2C24006903760BA /* /Users/zhangyuanhui/Game/src/core/touch.c */,
+				BD5D94635484443FBCA1892A /* /Users/zhangyuanhui/Game/tests/touch_test.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		05029DF67D9A43D2B8AAEF00 /* flight_test */ = {
+			isa = PBXGroup;
+			children = (
+				6947B5B195434C5FB05C9597 /* Source Files */,
+				EC1A8AF9D050490DB3A33E9A /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = flight_test;
+			sourceTree = "<group>";
+		};
+		0B805A10AA4645949D032F86 /* ALL_BUILD */ = {
+			isa = PBXGroup;
+			children = (
+				50AA791AF5DE44E7830436AD /* CMake Rules */,
+				4721CD65E3B645DF981761F7 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = ALL_BUILD;
+			sourceTree = "<group>";
+		};
+		1C340D284B3A44FDB1C5BF56 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				07106EF7C032418CA42BB55A /* /Users/zhangyuanhui/Game/src/combat/ai.c */,
+				B3162F722E474B79B3C34CDE /* /Users/zhangyuanhui/Game/src/combat/combat.c */,
+				796B9D1984F34EC09BF2B771 /* /Users/zhangyuanhui/Game/src/combat/weapon.c */,
+				1252D2E9409742F49620D0FD /* /Users/zhangyuanhui/Game/src/physics/aero_extra.c */,
+				784BE5D95CCA4CC080D210D6 /* /Users/zhangyuanhui/Game/src/physics/aero_f16.c */,
+				47D9DE2519F84B879182FDB0 /* /Users/zhangyuanhui/Game/src/physics/atmosphere.c */,
+				06C9AEAFD08C4182917E75DE /* /Users/zhangyuanhui/Game/src/physics/engine.c */,
+				98FEBC99EEB7440191814C31 /* /Users/zhangyuanhui/Game/src/physics/fcs.c */,
+				AD6433250B7843F69B460108 /* /Users/zhangyuanhui/Game/src/physics/flightmodel.c */,
+				B8ADB7D7F1FA45E6A90B93BF /* /Users/zhangyuanhui/Game/src/physics/gear.c */,
+				E74FAD96202B4086A7542FE6 /* /Users/zhangyuanhui/Game/src/physics/rigidbody.c */,
+				8D852C3AF3C344BDA83AD2DB /* /Users/zhangyuanhui/Game/src/physics/trim.c */,
+				5F985AD036104302A1EC5E8D /* /Users/zhangyuanhui/Game/src/physics/turbulence.c */,
+				ECBFAD9229894DB4A27DAAF8 /* /Users/zhangyuanhui/Game/src/world/heightfield.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		29F37CFEFD3A4B18B1DB4026 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				E73DE4309B0C45508A38AF32 /* /Users/zhangyuanhui/Game/tools/probe_input.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		3720233926AA4A099C3D6B03 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				8F987E844FD1480F8E543593 /* /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		50AA791AF5DE44E7830436AD /* CMake Rules */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = "CMake Rules";
+			sourceTree = "<group>";
+		};
+		56C0FBFAABD4406D9ACF6759 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		5B0827BD846B4FEC9D1A88B1 /* afterburner */ = {
+			isa = PBXGroup;
+			children = (
+				C4C03993E08F45489C3475A4 /* Resources */,
+				70079CF4D3034E888EC0FA43 /* Source Files */,
+				A59FE30F1677483B91B32348 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = afterburner;
+			sourceTree = "<group>";
+		};
+		6947B5B195434C5FB05C9597 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				8EA0A3EEBBAE4856A711FD98 /* /Users/zhangyuanhui/Game/tests/flight_test.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		70079CF4D3034E888EC0FA43 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				975444E34C744F4792A5D05C /* /Users/zhangyuanhui/Game/src/core/input.c */,
+				AB8B79C4AC48466FA26272FD /* /Users/zhangyuanhui/Game/src/core/stick.c */,
+				60F075EE1F9647B09D771936 /* /Users/zhangyuanhui/Game/src/core/touch.c */,
+				5B6BC8805E84451893A6F13B /* /Users/zhangyuanhui/Game/src/core/util.c */,
+				AD29E4822673485DACCD933D /* /Users/zhangyuanhui/Game/src/main.c */,
+				3B138E34F9BD43C18E847D8E /* /Users/zhangyuanhui/Game/src/model/model_gltf.c */,
+				5E35E159F57B4E0B81FA6566 /* /Users/zhangyuanhui/Game/src/render/camera.c */,
+				2E8A4032043E48EFA18630A8 /* /Users/zhangyuanhui/Game/src/render/effects.c */,
+				E48D4BBAC32C4F60BEB5D451 /* /Users/zhangyuanhui/Game/src/render/hud.c */,
+				0B4604F5E8DB4250B27A6CF6 /* /Users/zhangyuanhui/Game/src/render/navmap.c */,
+				712BE519ACE34EFD97753CB1 /* /Users/zhangyuanhui/Game/src/render/renderer.c */,
+				1F4EC8C8FF3343C88EF77CE8 /* /Users/zhangyuanhui/Game/src/render/shader.c */,
+				7517F1A6374C4334B55C47DC /* /Users/zhangyuanhui/Game/src/render/sky.c */,
+				00411D52CFB04261871DD335 /* /Users/zhangyuanhui/Game/src/world/scatter.c */,
+				254A8BB09803412D979D0F68 /* /Users/zhangyuanhui/Game/src/world/terrain.c */,
+				1E3C1BCFB8F140898809B14D /* /Users/zhangyuanhui/Game/vendor/vendor_impl.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		73593114F4C645AEA2C0DA88 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				741BC4DFB1414253B40087C1 /* /Users/zhangyuanhui/Game/src/core/stick.c */,
+				492EC8AF3EFF45789BFE9E65 /* /Users/zhangyuanhui/Game/tests/handling_test.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		85627F3C8C6746878E73B690 = {
+			isa = PBXGroup;
+			children = (
+				0B805A10AA4645949D032F86 /* ALL_BUILD */,
+				A4245375C664443CB5900F3A /* abphys */,
+				5B0827BD846B4FEC9D1A88B1 /* afterburner */,
+				AC7902B751EC486A9005557B /* combat_test */,
+				05029DF67D9A43D2B8AAEF00 /* flight_test */,
+				C3689D98F2124D85BEAA3FB2 /* handling_test */,
+				C941D533A1094EB9B984981F /* probe_input */,
+				8E2B81E5D4494AB6A7D32504 /* touch_test */,
+				F888DAF6D9AB4E75BDAFAB6C /* Products */,
+				3720233926AA4A099C3D6B03 /* Frameworks */,
+				56C0FBFAABD4406D9ACF6759 /* Resources */,
+			);
+			sourceTree = "<group>";
+		};
+		8E2B81E5D4494AB6A7D32504 /* touch_test */ = {
+			isa = PBXGroup;
+			children = (
+				0045A966AD1B46F7B2EFFA26 /* Source Files */,
+				61D0671949E54290ABBA4F99 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = touch_test;
+			sourceTree = "<group>";
+		};
+		A4245375C664443CB5900F3A /* abphys */ = {
+			isa = PBXGroup;
+			children = (
+				1C340D284B3A44FDB1C5BF56 /* Source Files */,
+				7AD288C0F2EA464EB8A42BA5 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = abphys;
+			sourceTree = "<group>";
+		};
+		AC7902B751EC486A9005557B /* combat_test */ = {
+			isa = PBXGroup;
+			children = (
+				F1F50F0882C94D90878237B0 /* Source Files */,
+				E8057E8BD8974720BB5BC209 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = combat_test;
+			sourceTree = "<group>";
+		};
+		C3689D98F2124D85BEAA3FB2 /* handling_test */ = {
+			isa = PBXGroup;
+			children = (
+				73593114F4C645AEA2C0DA88 /* Source Files */,
+				FBC6704BA7AE4202856B76D7 /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = handling_test;
+			sourceTree = "<group>";
+		};
+		C4C03993E08F45489C3475A4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7821708CFABD43D4ACEF76F7 /* /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		C941D533A1094EB9B984981F /* probe_input */ = {
+			isa = PBXGroup;
+			children = (
+				29F37CFEFD3A4B18B1DB4026 /* Source Files */,
+				8E687960FA1948958571380F /* /Users/zhangyuanhui/Game/CMakeLists.txt */,
+			);
+			name = probe_input;
+			sourceTree = "<group>";
+		};
+		F1F50F0882C94D90878237B0 /* Source Files */ = {
+			isa = PBXGroup;
+			children = (
+				74EF40B785B54364A89C3AF0 /* /Users/zhangyuanhui/Game/tests/combat_test.c */,
+			);
+			name = "Source Files";
+			sourceTree = "<group>";
+		};
+		F888DAF6D9AB4E75BDAFAB6C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9E376D24AE68471F8979E8FA /* abphys */,
+				BE3E667DF0244C2C8E76C1C3 /* afterburner */,
+				3230E56B618C471BB8755F00 /* combat_test */,
+				3538F0461E5B44E59A0AB4DE /* flight_test */,
+				8A907D7BDE8A4138B810FE7D /* handling_test */,
+				AD47D5527C2A49EA9E66B537 /* probe_input */,
+				74EB262D3979481FBCF0D053 /* touch_test */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		28E4A2E245D5BA6DDBC77A45 /* touch_test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C77F77775E354780A8B6CEDB /* Build configuration list for PBXNativeTarget "touch_test" */;
+			buildPhases = (
+				6437E5B2738C4DB8BBEFE74F /* Sources */,
+				D5F029031D3E4EF9BE8A19E0 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EC6D1B7E76DB446EBA0E1228 /* PBXTargetDependency */,
+			);
+			name = touch_test;
+			productName = touch_test;
+			productReference = 74EB262D3979481FBCF0D053 /* touch_test */;
+			productType = "com.apple.product-type.tool";
+		};
+		4107C8DC13078352C13C241E /* combat_test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D36EA575C5B3485688A83867 /* Build configuration list for PBXNativeTarget "combat_test" */;
+			buildPhases = (
+				9C0D6171B6D14953BBAB7D0D /* Sources */,
+				CC33F01E0CFA43579CCA32BA /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7549ED19E0C4BA7A7863E70 /* PBXTargetDependency */,
+				2C8B3601CBC04C178C88DD06 /* PBXTargetDependency */,
+			);
+			name = combat_test;
+			productName = combat_test;
+			productReference = 3230E56B618C471BB8755F00 /* combat_test */;
+			productType = "com.apple.product-type.tool";
+		};
+		5E0E300A3E3C7C77EB4F2F1D /* flight_test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00525626E5CC4FAD8B9C6990 /* Build configuration list for PBXNativeTarget "flight_test" */;
+			buildPhases = (
+				22F9DC6E50A54D68B15E5256 /* Sources */,
+				C06DD5445EFC4D0AA3611967 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F3E156FF8C7E44AB8F7DA55D /* PBXTargetDependency */,
+				CC6F9F695A254B799A4E7113 /* PBXTargetDependency */,
+			);
+			name = flight_test;
+			productName = flight_test;
+			productReference = 3538F0461E5B44E59A0AB4DE /* flight_test */;
+			productType = "com.apple.product-type.tool";
+		};
+		61F082EC4A1D87415C57D142 /* probe_input */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF48456E85E9423FB23AF311 /* Build configuration list for PBXNativeTarget "probe_input" */;
+			buildPhases = (
+				8D5C04C6A7D44002B3ED9116 /* Sources */,
+				69D5D1F59E1B42DDA7EA664F /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F621F4B9DFB643F39C7DD094 /* PBXTargetDependency */,
+			);
+			name = probe_input;
+			productName = probe_input;
+			productReference = AD47D5527C2A49EA9E66B537 /* probe_input */;
+			productType = "com.apple.product-type.tool";
+		};
+		73554113526DB9864C60F885 /* abphys */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33383AD9FDB14D2E83CA13FA /* Build configuration list for PBXNativeTarget "abphys" */;
+			buildPhases = (
+				6FB13542DB8D4B77BEFC32F8 /* Sources */,
+				71870BD0563B4DEBB418E969 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DCA8376FA1224BF09937DFBA /* PBXTargetDependency */,
+			);
+			name = abphys;
+			productName = abphys;
+			productReference = 9E376D24AE68471F8979E8FA /* abphys */;
+			productType = "com.apple.product-type.library.static";
+		};
+		C044402070A57E139C652115 /* handling_test */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6B10C78F22F7417FA4F3CD5F /* Build configuration list for PBXNativeTarget "handling_test" */;
+			buildPhases = (
+				D30656DAE5CA4D4EAB525BE3 /* Sources */,
+				9F53DDDCC7FF44BAB7586533 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B4A4DB7F78604A1785CD88A1 /* PBXTargetDependency */,
+				393A2747700844B08EBC374F /* PBXTargetDependency */,
+			);
+			name = handling_test;
+			productName = handling_test;
+			productReference = 8A907D7BDE8A4138B810FE7D /* handling_test */;
+			productType = "com.apple.product-type.tool";
+		};
+		FAF6D379120972524180A528 /* afterburner */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F9BF330FBC364EC4B0A4D92A /* Build configuration list for PBXNativeTarget "afterburner" */;
+			buildPhases = (
+				342D916FCAE94A2B87D81CFA /* Sources */,
+				0502C245841948E08460EDC2 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25D56FBA4A2F4107A72CE6B1 /* PBXTargetDependency */,
+				382FCB8E3697468C8E1378C1 /* PBXTargetDependency */,
+			);
+			name = afterburner;
+			productName = afterburner;
+			productReference = BE3E667DF0244C2C8E76C1C3 /* afterburner */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8D3EA0DE5F8492899429503 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1520;
+			};
+			buildConfigurationList = 83F81CD27E5C4310B1590AE3 /* Build configuration list for PBXProject "Afterburner" */;
+			buildSettings = {
+			};
+			buildStyles = (
+				B8E1C1D4130B4B34A4622B8E /* Debug */,
+				BBD44925D6424F4C914752F1 /* Release */,
+				FAB5F84CBF1C4607BDA66442 /* MinSizeRel */,
+				C9B349406ACA4BE89AFD5518 /* RelWithDebInfo */,
+			);
+			compatibilityVersion = "Xcode 3.2";
+			hasScannedForEncodings = 0;
+			mainGroup = 85627F3C8C6746878E73B690;
+			projectDirPath = /Users/zhangyuanhui/Game;
+			projectRoot = "";
+			targets = (
+				4A5CD56C349B06FFEAD0C7C1 /* ALL_BUILD */,
+				73554113526DB9864C60F885 /* abphys */,
+				FAF6D379120972524180A528 /* afterburner */,
+				4107C8DC13078352C13C241E /* combat_test */,
+				5E0E300A3E3C7C77EB4F2F1D /* flight_test */,
+				C044402070A57E139C652115 /* handling_test */,
+				61F082EC4A1D87415C57D142 /* probe_input */,
+				D52D4F42F9913C3A0CEFD685 /* RUN_TESTS */,
+				28E4A2E245D5BA6DDBC77A45 /* touch_test */,
+				925E77830126FFA661614DB6 /* ZERO_CHECK */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		003C8D08B0008F35F218E126 /* CMake PostBuild Rules */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "CMake PostBuild Rules";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  /usr/local/bin/ctest -C $CONFIGURATION$EFFECTIVE_PLATFORM_NAME
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  /usr/local/bin/ctest -C $CONFIGURATION$EFFECTIVE_PLATFORM_NAME
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  /usr/local/bin/ctest -C $CONFIGURATION$EFFECTIVE_PLATFORM_NAME
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  /usr/local/bin/ctest -C $CONFIGURATION$EFFECTIVE_PLATFORM_NAME
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		3C0110FC8322DE7E50886E21 = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		653B4EE386968F8FE2A39174 /* Generate CMakeFiles/ZERO_CHECK */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ZERO_CHECK";
+			outputPaths = (
+/Users/zhangyuanhui/Game/build/CMakeFiles/ZERO_CHECK			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  make -f /Users/zhangyuanhui/Game/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  make -f /Users/zhangyuanhui/Game/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  make -f /Users/zhangyuanhui/Game/build/CMakeScripts/ReRunCMake.make
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  make -f /Users/zhangyuanhui/Game/build/CMakeScripts/ReRunCMake.make
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		910A41151295C5F9742C25BD = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+		93A2B55ECF5875C37059B35A /* Generate CMakeFiles/ALL_BUILD */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Generate CMakeFiles/ALL_BUILD";
+			outputPaths = (
+/Users/zhangyuanhui/Game/build/CMakeFiles/ALL_BUILD			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e
+if test \"$CONFIGURATION\" = \"Debug\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"Release\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"MinSizeRel\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  echo Build\\ all\\ projects
+fi
+if test \"$CONFIGURATION\" = \"RelWithDebInfo\"; then :
+  cd /Users/zhangyuanhui/Game/build
+  echo Build\\ all\\ projects
+fi
+";
+			showEnvVarsInLog = 0;
+		};
+		9B50530E35CC49C82C2FACCF = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# shell script goes here
+exit 0";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		22F9DC6E50A54D68B15E5256 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C17B3C02278C454C8F91D85E /* /Users/zhangyuanhui/Game/tests/flight_test.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		342D916FCAE94A2B87D81CFA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7D36FC7290CE4E1B865D76EB /* /Users/zhangyuanhui/Game/src/core/input.c */,
+				0E750C24BFFE46F2BC8B4E1C /* /Users/zhangyuanhui/Game/src/core/stick.c */,
+				5C5BC38A3265435492D7FC7D /* /Users/zhangyuanhui/Game/src/core/touch.c */,
+				00CDA1FEA56B461489D6BF81 /* /Users/zhangyuanhui/Game/src/core/util.c */,
+				574224F0ED254DA1B670F60D /* /Users/zhangyuanhui/Game/src/main.c */,
+				0A4CABD5E5A147628DBD59C7 /* /Users/zhangyuanhui/Game/src/model/model_gltf.c */,
+				57C00CF4FC4E4F5D87274A19 /* /Users/zhangyuanhui/Game/src/render/camera.c */,
+				A0B12A39B2B94E5DAC65D4E2 /* /Users/zhangyuanhui/Game/src/render/effects.c */,
+				4340066B1E2C42DE939E256B /* /Users/zhangyuanhui/Game/src/render/hud.c */,
+				473A66B63F414C709A98EB76 /* /Users/zhangyuanhui/Game/src/render/navmap.c */,
+				611C9474F653476AA9AEFE02 /* /Users/zhangyuanhui/Game/src/render/renderer.c */,
+				58EDD4923C684B20AB3171FC /* /Users/zhangyuanhui/Game/src/render/shader.c */,
+				EE6B789B301549F0B3990F1B /* /Users/zhangyuanhui/Game/src/render/sky.c */,
+				440272B408A7446DA3B7861A /* /Users/zhangyuanhui/Game/src/world/scatter.c */,
+				9ACA4BEFA0524B4293CAE17E /* /Users/zhangyuanhui/Game/src/world/terrain.c */,
+				D6720247D149489EB9943355 /* /Users/zhangyuanhui/Game/vendor/vendor_impl.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6437E5B2738C4DB8BBEFE74F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				72EFE305EBF94450934D5087 /* /Users/zhangyuanhui/Game/src/core/touch.c */,
+				5AE7EF0945F24E40B0B62040 /* /Users/zhangyuanhui/Game/tests/touch_test.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6FB13542DB8D4B77BEFC32F8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC73295AA59A490AB7E2F0C1 /* /Users/zhangyuanhui/Game/src/combat/ai.c */,
+				CD9ED6A154BF4028A55093F9 /* /Users/zhangyuanhui/Game/src/combat/combat.c */,
+				E462A6420FC8421985A20136 /* /Users/zhangyuanhui/Game/src/combat/weapon.c */,
+				BA89E8A864814C99B096CA3A /* /Users/zhangyuanhui/Game/src/physics/aero_extra.c */,
+				9E28B9698B73493EB52FB7C9 /* /Users/zhangyuanhui/Game/src/physics/aero_f16.c */,
+				9549F83C9D634313B1C93EA2 /* /Users/zhangyuanhui/Game/src/physics/atmosphere.c */,
+				32604C1029CD4B29BE3231C5 /* /Users/zhangyuanhui/Game/src/physics/engine.c */,
+				277F059B37D040DE971F5E2A /* /Users/zhangyuanhui/Game/src/physics/fcs.c */,
+				DF1ADC923F244D75AFF37653 /* /Users/zhangyuanhui/Game/src/physics/flightmodel.c */,
+				09D0A609F13742A498EBE166 /* /Users/zhangyuanhui/Game/src/physics/gear.c */,
+				DB59084F7DA04D368700488D /* /Users/zhangyuanhui/Game/src/physics/rigidbody.c */,
+				20CD8EAE81584EDC8980933A /* /Users/zhangyuanhui/Game/src/physics/trim.c */,
+				AA9B45DB7EEA456FA25D7FA3 /* /Users/zhangyuanhui/Game/src/physics/turbulence.c */,
+				4952A1F5C6D34CB58E415143 /* /Users/zhangyuanhui/Game/src/world/heightfield.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8D5C04C6A7D44002B3ED9116 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2BFAC411BB614E9CA106905F /* /Users/zhangyuanhui/Game/tools/probe_input.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9C0D6171B6D14953BBAB7D0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5CE9735D32604E14B6CED121 /* /Users/zhangyuanhui/Game/tests/combat_test.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D30656DAE5CA4D4EAB525BE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C57845A440174DB388498766 /* /Users/zhangyuanhui/Game/src/core/stick.c */,
+				42D05B22A9654F45A9BF0C22 /* /Users/zhangyuanhui/Game/tests/handling_test.c */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0C10CFD8E34842FDABFFAE28 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = FAF6D379120972524180A528 /* afterburner */;
+			targetProxy = A290963538C9432DA698C9F8 /* PBXContainerItemProxy */;
+		};
+		241B92D240E047479A1341D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C044402070A57E139C652115 /* handling_test */;
+			targetProxy = 9CACBFB5FF29426684A7075A /* PBXContainerItemProxy */;
+		};
+		25D56FBA4A2F4107A72CE6B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73554113526DB9864C60F885 /* abphys */;
+			targetProxy = F827FCC3353A436DB1A5A706 /* PBXContainerItemProxy */;
+		};
+		2C8B3601CBC04C178C88DD06 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = 08324F4BBB39425A96D4DDA8 /* PBXContainerItemProxy */;
+		};
+		382FCB8E3697468C8E1378C1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = 59C6D04AE0834953997ED66E /* PBXContainerItemProxy */;
+		};
+		393A2747700844B08EBC374F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = 1FB438DD509E400280ABEC03 /* PBXContainerItemProxy */;
+		};
+		4554363EF1114E97A64604E3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = B12FFE6CD5374C7FB4FF9657 /* PBXContainerItemProxy */;
+		};
+		4B291E6546BD4F1DB0B3AFF2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73554113526DB9864C60F885 /* abphys */;
+			targetProxy = 46C202EDCE804C97965FA598 /* PBXContainerItemProxy */;
+		};
+		8BD041B3003048AF9588ABD5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4107C8DC13078352C13C241E /* combat_test */;
+			targetProxy = D60DEECDC0E145179DCA1AC6 /* PBXContainerItemProxy */;
+		};
+		B4A4DB7F78604A1785CD88A1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73554113526DB9864C60F885 /* abphys */;
+			targetProxy = A1449B5EA21F40A3BD623FB7 /* PBXContainerItemProxy */;
+		};
+		B91E4429CBAA49809E40C856 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 28E4A2E245D5BA6DDBC77A45 /* touch_test */;
+			targetProxy = DD0C8593981646B7BD1ABE00 /* PBXContainerItemProxy */;
+		};
+		CC6F9F695A254B799A4E7113 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = A8D52CEEC484438FA9D5222B /* PBXContainerItemProxy */;
+		};
+		D7549ED19E0C4BA7A7863E70 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73554113526DB9864C60F885 /* abphys */;
+			targetProxy = E01B69D99394405499DEEACB /* PBXContainerItemProxy */;
+		};
+		DCA8376FA1224BF09937DFBA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = 8DCA7A0180CB4D458E000A19 /* PBXContainerItemProxy */;
+		};
+		EC6D1B7E76DB446EBA0E1228 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = 59881302EBC44FAEA8C45E62 /* PBXContainerItemProxy */;
+		};
+		F0DE065C358244AF8828BF45 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 61F082EC4A1D87415C57D142 /* probe_input */;
+			targetProxy = D9FDF18E042F43468E85CE74 /* PBXContainerItemProxy */;
+		};
+		F24BFD0AFD7048B28C842BF4 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5E0E300A3E3C7C77EB4F2F1D /* flight_test */;
+			targetProxy = 93449C6F5E7842D2B4FA94CD /* PBXContainerItemProxy */;
+		};
+		F3E156FF8C7E44AB8F7DA55D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 73554113526DB9864C60F885 /* abphys */;
+			targetProxy = F2E16EFAC2344F2F801EED9B /* PBXContainerItemProxy */;
+		};
+		F621F4B9DFB643F39C7DD094 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 925E77830126FFA661614DB6 /* ZERO_CHECK */;
+			targetProxy = DF779F41C1A64E518F9335B8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		02524C3AC255489E9A74D496 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Debug/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = handling_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/handling_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		049D904479904F118347CE42 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		0C768715E6F04E9A8356C790 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Release/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = flight_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/flight_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		0E710E4BB48E43EBA5E07171 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = probe_input;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/probe_input.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		0F41C190C164440CB5646C81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Debug/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = combat_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/combat_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		1C49EB0D76AC4BDF8FD54005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks,"$(inherited)");
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GL_SILENCE_DEPRECATION,"'ASSET_ROOT=\"/Users/zhangyuanhui/Game/assets\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/Users/zhangyuanhui/Game/vendor,"$(inherited)");
+				INFOPLIST_FILE = /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Debug/libabphys.a,"-framework OpenGL","-lm",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = local.afterburner;
+				PRODUCT_NAME = afterburner;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/afterburner.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		2404F25E709B444DBD30A167 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = abphys;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/abphys.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		2A4064DB509849DEAD60C796 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks,"$(inherited)");
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GL_SILENCE_DEPRECATION,"'ASSET_ROOT=\"/Users/zhangyuanhui/Game/assets\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/Users/zhangyuanhui/Game/vendor,"$(inherited)");
+				INFOPLIST_FILE = /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/RelWithDebInfo/libabphys.a,"-framework OpenGL","-lm",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = local.afterburner;
+				PRODUCT_NAME = afterburner;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/afterburner.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		2E9F47723CAD4C99B4703029 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks,"$(inherited)");
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GL_SILENCE_DEPRECATION,"'ASSET_ROOT=\"/Users/zhangyuanhui/Game/assets\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/Users/zhangyuanhui/Game/vendor,"$(inherited)");
+				INFOPLIST_FILE = /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Release/libabphys.a,"-framework OpenGL","-lm",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = local.afterburner;
+				PRODUCT_NAME = afterburner;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/afterburner.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		3124002FD2A54FE48211DE76 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		3A33B5630F974C608FCE1B2F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = RUN_TESTS;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		405B9AB888704D1C822980A8 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/zhangyuanhui/Game/build/build;
+			};
+			name = MinSizeRel;
+		};
+		42451130B734492EB3905CCD /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/MinSizeRel/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = combat_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/combat_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		4852F6883C504F9AA41BEE02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = RUN_TESTS;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		51EC62E5B7564393AA0F1AFC /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		5224922E441A426DA48CD4F2 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/MinSizeRel/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = handling_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/handling_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		53FC6097F60B4B06BA97571A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Release/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = combat_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/combat_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		66C201F3F6CB44EB9CAB688B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = abphys;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/abphys.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		6AB7BEF936FD48D1B7B81666 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = touch_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/touch_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		6E160C381D2740ACA9EB3A87 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = probe_input;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/probe_input.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		7204DC2603334B5FA7576FF9 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/zhangyuanhui/Game/build/build;
+			};
+			name = RelWithDebInfo;
+		};
+		81BBF26057394456832850FA /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = RUN_TESTS;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		894EB8E245A7400BBD23AE6B /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = probe_input;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/probe_input.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		8CB7E9F45F6F46D3BDEF7C0B /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		92D4B9C768504B30A020A63F /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/RelWithDebInfo/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = combat_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/combat_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		951C4C1EDF21474F978DA98A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		A65DE2190CDB4EF4B2AB55F7 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/RelWithDebInfo/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = flight_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/flight_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		A90C89E855BD478490FD1BEA /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = RUN_TESTS;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		AF1F34FFD1494938B81B5F2A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				SDKROOT = "";
+				SYMROOT = /Users/zhangyuanhui/Game/build/build;
+			};
+			name = Debug;
+		};
+		B26E197B29FA45A5A0754B66 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = touch_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/touch_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		B706474E9B6C41A191FBD9E5 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = abphys;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/abphys.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		B7E20C8ECCE4462DA56089FC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Debug/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = flight_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/flight_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		B98FFF98572B427896078F82 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/MinSizeRel/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = flight_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/flight_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		BA1287014F10495D81DB97F0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = probe_input;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/probe_input.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		C563ED8414B94EB5BD275CE2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = lib;
+				EXECUTABLE_SUFFIX = .a;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				LIBRARY_STYLE = STATIC;
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LIBTOOLFLAGS = ("");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = abphys;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/abphys.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		C574692F598246C393449E1A /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				FRAMEWORK_SEARCH_PATHS = (/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks,"$(inherited)");
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'",GL_SILENCE_DEPRECATION,"'ASSET_ROOT=\"/Users/zhangyuanhui/Game/assets\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/Users/zhangyuanhui/Game/vendor,"$(inherited)");
+				INFOPLIST_FILE = /Users/zhangyuanhui/Game/build/CMakeFiles/afterburner.dir/Info.plist;
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' -D_THREAD_SAFE ","$(inherited)");
+				OTHER_LDFLAGS = ("'-Wl,-framework,Cocoa' -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/MinSizeRel/libabphys.a,"-framework OpenGL","-lm",/usr/local/lib/libSDL2main.a,/usr/local/lib/libSDL2.dylib,"$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = local.afterburner;
+				PRODUCT_NAME = afterburner;
+				SECTORDER_FLAGS = "";
+				SYSTEM_HEADER_SEARCH_PATHS = (/usr/local/include,/usr/local/include/SDL2,"$(inherited)");
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/afterburner.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		D5A359CB416147149D891596 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ZERO_CHECK;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		D715D64062B34006A026B771 /* MinSizeRel */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/MinSizeRel;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = touch_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/touch_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = MinSizeRel;
+		};
+		E13C4911EBA6436EB302D70C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = x86_64;
+				MACOSX_DEPLOYMENT_TARGET = 13.7;
+				SDKROOT = "";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SYMROOT = /Users/zhangyuanhui/Game/build/build;
+			};
+			name = Release;
+		};
+		E3CBDFC2F59645E1B16126FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+		E52812919BD546748B42D193 /* RelWithDebInfo */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/RelWithDebInfo;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 2;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("       -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/RelWithDebInfo/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = handling_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/handling_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = RelWithDebInfo;
+		};
+		E99B9CD794344189BD82FBEC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				COMBINE_HIDPI_IMAGES = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				INSTALL_PATH = "";
+				OTHER_LDFLAGS = ("","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = ALL_BUILD;
+				SECTORDER_FLAGS = "";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		EBFB893262604584AEF2B1EE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Debug;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("   '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names","-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = touch_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/touch_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Debug;
+		};
+		EE321B7E6A2B4FDDA1FC4B03 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = x86_64;
+				COMBINE_HIDPI_IMAGES = YES;
+				CONFIGURATION_BUILD_DIR = /Users/zhangyuanhui/Game/build/Release;
+				EXECUTABLE_PREFIX = "";
+				EXECUTABLE_SUFFIX = "";
+				GCC_GENERATE_DEBUGGING_SYMBOLS = NO;
+				GCC_INLINES_ARE_PRIVATE_EXTERN = NO;
+				GCC_OPTIMIZATION_LEVEL = 3;
+				GCC_PREPROCESSOR_DEFINITIONS = ("'CMAKE_INTDIR=\"$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)\"'","$(inherited)");
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				HEADER_SEARCH_PATHS = (/Users/zhangyuanhui/Game/src,/usr/local/include,"$(inherited)");
+				INSTALL_PATH = "";
+				ONLY_ACTIVE_ARCH = NO;
+				OTHER_CFLAGS = ("    -DNDEBUG '-std=gnu11' -Wall -Wextra -Wno-unused-parameter -Wundef '-ffp-contract=off' ","$(inherited)");
+				OTHER_LDFLAGS = (" -Wl,-search_paths_first -Wl,-headerpad_max_install_names",/Users/zhangyuanhui/Game/build/Release/libabphys.a,"-lm","$(inherited)");
+				OTHER_REZFLAGS = "";
+				PRODUCT_NAME = handling_test;
+				SECTORDER_FLAGS = "";
+				TARGET_TEMP_DIR = "/Users/zhangyuanhui/Game/build/build/handling_test.build/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)";
+				USE_HEADERMAP = NO;
+				WARNING_CFLAGS = ("$(inherited)");
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		00525626E5CC4FAD8B9C6990 /* Build configuration list for PBXNativeTarget "flight_test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B7E20C8ECCE4462DA56089FC /* Debug */,
+				0C768715E6F04E9A8356C790 /* Release */,
+				B98FFF98572B427896078F82 /* MinSizeRel */,
+				A65DE2190CDB4EF4B2AB55F7 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		33383AD9FDB14D2E83CA13FA /* Build configuration list for PBXNativeTarget "abphys" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C563ED8414B94EB5BD275CE2 /* Debug */,
+				66C201F3F6CB44EB9CAB688B /* Release */,
+				2404F25E709B444DBD30A167 /* MinSizeRel */,
+				B706474E9B6C41A191FBD9E5 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5C93BA31564B4CE3A153BA91 /* Build configuration list for PBXAggregateTarget "ALL_BUILD" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E99B9CD794344189BD82FBEC /* Debug */,
+				E3CBDFC2F59645E1B16126FF /* Release */,
+				8CB7E9F45F6F46D3BDEF7C0B /* MinSizeRel */,
+				049D904479904F118347CE42 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6B10C78F22F7417FA4F3CD5F /* Build configuration list for PBXNativeTarget "handling_test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				02524C3AC255489E9A74D496 /* Debug */,
+				EE321B7E6A2B4FDDA1FC4B03 /* Release */,
+				5224922E441A426DA48CD4F2 /* MinSizeRel */,
+				E52812919BD546748B42D193 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83F81CD27E5C4310B1590AE3 /* Build configuration list for PBXProject "Afterburner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF1F34FFD1494938B81B5F2A /* Debug */,
+				E13C4911EBA6436EB302D70C /* Release */,
+				405B9AB888704D1C822980A8 /* MinSizeRel */,
+				7204DC2603334B5FA7576FF9 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		9F1B3B97D0904E3A902C3127 /* Build configuration list for PBXAggregateTarget "RUN_TESTS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3A33B5630F974C608FCE1B2F /* Debug */,
+				4852F6883C504F9AA41BEE02 /* Release */,
+				81BBF26057394456832850FA /* MinSizeRel */,
+				A90C89E855BD478490FD1BEA /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C516AE709050414C8C997C31 /* Build configuration list for PBXAggregateTarget "ZERO_CHECK" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				951C4C1EDF21474F978DA98A /* Debug */,
+				3124002FD2A54FE48211DE76 /* Release */,
+				51EC62E5B7564393AA0F1AFC /* MinSizeRel */,
+				D5A359CB416147149D891596 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C77F77775E354780A8B6CEDB /* Build configuration list for PBXNativeTarget "touch_test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EBFB893262604584AEF2B1EE /* Debug */,
+				6AB7BEF936FD48D1B7B81666 /* Release */,
+				D715D64062B34006A026B771 /* MinSizeRel */,
+				B26E197B29FA45A5A0754B66 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D36EA575C5B3485688A83867 /* Build configuration list for PBXNativeTarget "combat_test" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0F41C190C164440CB5646C81 /* Debug */,
+				53FC6097F60B4B06BA97571A /* Release */,
+				42451130B734492EB3905CCD /* MinSizeRel */,
+				92D4B9C768504B30A020A63F /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DF48456E85E9423FB23AF311 /* Build configuration list for PBXNativeTarget "probe_input" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0E710E4BB48E43EBA5E07171 /* Debug */,
+				BA1287014F10495D81DB97F0 /* Release */,
+				6E160C381D2740ACA9EB3A87 /* MinSizeRel */,
+				894EB8E245A7400BBD23AE6B /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F9BF330FBC364EC4B0A4D92A /* Build configuration list for PBXNativeTarget "afterburner" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C49EB0D76AC4BDF8FD54005 /* Debug */,
+				2E9F47723CAD4C99B4703029 /* Release */,
+				C574692F598246C393449E1A /* MinSizeRel */,
+				2A4064DB509849DEAD60C796 /* RelWithDebInfo */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D8D3EA0DE5F8492899429503 /* Project object */;
+}

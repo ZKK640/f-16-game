@@ -1,0 +1,7 @@
+Target dependency graph (3 targets)
+Target 'afterburner' in project 'Afterburner'
+➜ Explicit dependency on target 'abphys' in project 'Afterburner'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'Afterburner'
+Target 'abphys' in project 'Afterburner'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'Afterburner'
+Target 'ZERO_CHECK' in project 'Afterburner' (no dependencies)

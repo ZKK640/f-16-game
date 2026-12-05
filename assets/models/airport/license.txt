@@ -1,0 +1,11 @@
+Model Information:
+* title:	low poly airport
+* source:	https://sketchfab.com/3d-models/low-poly-airport-c90d33875c824a1884a1dc936db405a3
+* author:	pilotcandle5470 (https://sketchfab.com/runzew68)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "low poly airport" (https://sketchfab.com/3d-models/low-poly-airport-c90d33875c824a1884a1dc936db405a3) by pilotcandle5470 (https://sketchfab.com/runzew68) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

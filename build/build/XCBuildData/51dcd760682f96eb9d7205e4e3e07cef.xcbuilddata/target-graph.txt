@@ -1,0 +1,4 @@
+Target dependency graph (2 targets)
+Target 'touch_test' in project 'Afterburner'
+➜ Explicit dependency on target 'ZERO_CHECK' in project 'Afterburner'
+Target 'ZERO_CHECK' in project 'Afterburner' (no dependencies)

@@ -1,0 +1,573 @@
+Start testing: Aug 05 13:41 CST
+----------------------------------------------------------
+1/4 Testing: flight
+1/4 Test: flight
+Command: "/Users/zhangyuanhui/Game/build/Debug/flight_test"
+Directory: /Users/zhangyuanhui/Game/build
+"flight" start time: Aug 05 13:41 CST
+Output:
+----------------------------------------------------------
+AFTERBURNER flight model regression
+
+== unit conversions
+  ok   ft -> m                                                    0.3048
+  ok   m -> ft                                                    3.2808
+  ok   lbf -> N                                                   4.4482
+  ok   slug ft^2 -> kg m^2                                        1.3558
+  ok   deg/rad round trip                                              1
+  ok   wing area, m^2                                             27.871
+  ok   span, m                                                     9.144
+  ok   mean aerodynamic chord, m                                  3.4503
+  ok   mass, kg                                                   9298.6
+  ok   Iyy, kg m^2                                                 75674
+
+== 1976 standard atmosphere
+  ok   sea level temperature, K                                   288.15
+  ok   sea level pressure, Pa                                 1.0132e+05
+  ok   sea level density, kg/m^3                                   1.225
+  ok   sea level speed of sound, m/s                              340.29
+  ok   tropopause temperature, K                                  216.65
+  ok   tropopause pressure, Pa                                     22632
+  ok   tropopause density, kg/m^3                                0.36392
+  ok   density at 5 km                                           0.73612
+  ok   density decreases monotonically to 30 km
+  ok   CAS equals TAS at sea level                                   200
+  ok   CAS below TAS at altitude
+
+== TP-1538 aero tables
+  ok   CX(-10 deg, de=0)                                          -0.022
+  ok   Cm(-10 deg, de=0)                                          -0.046
+  ok   CX(45 deg, de=+24)                                           0.04
+  ok   Cm(45 deg, de=+24)                                         -0.005
+  ok   CX(20 deg, de=-12)                                          0.127
+  ok   Cm(20 deg, de=-12)                                          0.127
+  ok   CX interpolates at 22.5 deg                                 0.129
+  ok   CZ(0 deg)                                                    -0.1
+  ok   CZ(45 deg)                                                 -2.229
+  ok   CZ elevator term                                            -0.29
+  ok   CXq(-10 deg)                                               -0.267
+  ok   Cmq(-10 deg)                                                -7.21
+  ok   CZq(45 deg)                                                 -35.3
+  ok   Cmq and Clp negative over -10..45 deg
+  ok   Cl is odd in beta                                           0.034
+  ok   Cn is odd in beta                                          -0.039
+  ok   positive beta gives positive Cn (weathercock stable)
+  ok   positive beta gives negative Cl (dihedral effect)
+  ok   Cl vanishes at zero beta                                        0
+  ok   Cn vanishes at zero beta                                        0
+  ok   dCl/d(aileron) negative over the whole table
+  ok   alpha clamps above 45 deg                                  -2.229
+  ok   alpha clamps below -10 deg                                   0.77
+
+== F100 thrust deck
+  ok   military, SL, M0 (lbf)                                      12680
+  ok   maximum, SL, M0 (lbf)                                       20000
+  ok   idle, SL, M0 (lbf)                                           1060
+  ok   military, 50k ft, M0                                         1400
+  ok   maximum, SL, M1.0                                           28886
+  ok   military thrust falls monotonically with altitude
+  ok   afterburner thrust rises with Mach at sea level
+  ok   maximum exceeds military at altitude
+  ok   throttle 0 -> power 0                                           0
+  ok   detent -> military power                                   50.004
+  ok   full throttle -> power 100                                    100
+  ok   idle to military spool time, s                             4.3083
+  ok   settles at full power                                         100
+  ok   no overshoot past 100
+
+== frames, quaternions, rigid body
+  ok   gravity x at 10 deg pitch                                 -1.7029
+  ok   gravity y                                                       0
+  ok   gravity z at 10 deg pitch                                  9.6577
+  ok   euler round trip: roll                                        0.3
+  ok   euler round trip: pitch                                      -0.4
+  ok   euler round trip: yaw                                           2
+  ok   rotation round trip                                    6.2804e-16
+  ok   yaw rate integrates to yaw angle                             0.05
+  ok   banked 90: roll unchanged by body pitch                        90
+  ok   banked 90: body pitch does NOT change pitch            7.9514e-16
+  ok   banked 90: body pitch swings the YAW                       11.459
+  ok   banked 90: body yaw pitches the nose down                 -11.459
+  ok   rb_solve inverts rb_Iw                                          0
+  ok   Ixz present (roll-yaw coupling modelled)
+  ok   angular momentum conserved                                 1.0001
+
+== trim
+  ok   converges at 0 m / 180 m/s
+  ok     alpha at 0 m, deg                                        1.0766
+  ok     throttle at 0 m                                         0.17982
+  ok   converges at 3000 m / 220 m/s
+  ok     alpha at 3000 m, deg                                    0.96562
+  ok     throttle at 3000 m                                      0.29516
+  ok   converges at 6000 m / 260 m/s
+  ok     alpha at 6000 m, deg                                    0.93338
+  ok     throttle at 6000 m                                       0.3738
+  ok   converges at 9000 m / 280 m/s
+  ok     alpha at 9000 m, deg                                      1.458
+  ok     throttle at 9000 m                                      0.46657
+  ok   trim for hands-off check
+  ok   altitude held for 30 s hands-off, m                        1.4698
+  ok   airspeed held for 30 s, m/s                                220.78
+  ok   trim slow
+  ok   trim fast
+  ok   slower flight trims at higher alpha
+
+== load factor
+  ok   trim for nz check
+  ok   level flight reads +1 g                                   0.99997
+  ok   no lateral g in level flight                                    0
+  ok   aft stick produces positive g
+  ok   aft stick produces nose-up pitch rate
+
+== control surface signs
+  ok   trim for surface sign check
+  ok   stabilator trailing edge up pitches nose up
+  ok   stabilator trailing edge down pitches nose down
+  ok   negative aileron rolls right
+  ok   negative rudder yaws right
+  ok   increased alpha gives nose-down moment (statically stable)
+  ok   right sideslip yaws right (weathercock)
+  ok   right sideslip rolls left (dihedral)
+
+== flight control limiters
+  ok   trim for AOA limiter check
+  ok   peak alpha under full aft stick, deg                       26.959
+  ok   trim for g limiter check
+  ok   peak g under full aft stick                                8.6692
+  ok   trim for roll check
+  ok   peak roll rate to the right, deg/s                         319.56
+  ok   trim for left roll check
+  ok   left stick rolls left
+
+== performance envelope
+  ok   trim at 6 km / 250 m/s
+  ok   cruise throttle fraction                                  0.35862
+  ok   trim for climb test
+  ok   climb rate at military power, m/s                          45.824
+  ok   sea level static thrust to weight                         0.97561
+  ok   CL at the 25.2 deg alpha limit                             1.5549
+  ok   1 g stall speed, kt                                        113.93
+
+== speed brake
+  ok   trim at 1.5 km / 90 m/s
+  ok   starts closed                                                   0
+  ok   time to full deflection, s                                    2.1
+  ok   reaches the stop and stops there                                1
+  ok   trim at 1.5 km / 200 m/s
+  ok   open costs energy rather than adding it
+  ok   drag increment matches 0.062 in CD                        0.99997
+  ok   blown down by dynamic pressure at 300 m/s
+  ok   still worth something when blown down
+  ok   trim for the deceleration check
+  ok   deceleration on approach, m/s^2                           0.71579
+
+== landing gear and ground reaction
+  ok   weight on wheels after settling
+  ok   resting CG height, m                                       1.6595
+  ok   at rest, m/s                                              0.01177
+  ok   sits near level, deg                                      0.39933
+  ok   sits wings level, deg                                    0.017127
+  ok   nose gear share of static weight                          0.13893
+  ok   latch sets on contact
+  ok   latch survives a 50 ms bounce
+  ok   latch clears after a real liftoff
+  ok   full steering authority at rest                                 1
+  ok   half authority by 49 kt
+  ok   little authority at rotation speed
+  ok   the nose wheel never goes fully dead
+  ok   authority is monotonic in groundspeed
+  ok   right steering yaws right at taxi speed
+  ok   still steers the same way at speed
+  ok   the same command is far gentler at speed
+
+== integrator
+  ok   trim for integrator check
+  ok   60 Hz vs 240 Hz divergence after 10 s, m                   3.1649
+  ok   quaternion stays unit length                                    1
+  ok   state stays finite
+
+== terrain heightfield
+  ok   noise mean                                                0.50154
+  ok   fraction of samples below 0.5                              0.4964
+  ok   noise minimum                                          0.00072649
+  ok   noise maximum                                             0.99904
+  ok   terrain has more than 300 m of relief
+  ok   mean elevation, m                                           260.4
+  ok   runway highest point                                            0
+  ok   runway lowest point                                             0
+  ok   forest density stays inside [0,1] over the whole map
+  ok   fraction of the map in forest                             0.46466
+  ok   fraction in open country                                  0.41496
+  ok   no forest on the runway                                         0
+  ok   none on the apron                                               0
+  ok   airfield mask is 1 at the origin                                1
+  ok   and 0 out in the country                                        0
+  ok   airfield mask falls off with distance
+  ok   height function is deterministic
+  ok   runway normal points straight up                                1
+  ok   highest ground in the approach corridor, m                 129.88
+  ok   3 degree glideslope is clear at both ends
+  ok   highest peak on the map, m                                 2175.9
+
+== transonic drag rise
+  ok   no wave drag at M 0.30                                          0
+  ok   no wave drag at the onset Mach                                  0
+  ok   drag rises through the transonic
+  ok   still rising at M 1.10
+  ok   falls away past the peak
+  ok   onset is monotone
+  ok   maximum level Mach at sea level                            1.0692
+  ok   maximum level Mach at 11 km                                1.8779
+
+== fuel and variable mass
+  ok   lb/(lbf h) -> kg/(N s)                                 2.8325e-05
+  ok   empty plus reference fuel is the reference weight          9298.6
+  ok   military flow at sea level, kg/s                           1.1823
+  ok   full afterburner flow at sea level, kg/s                   4.8887
+  ok   afterburner burns several times military
+  ok   full tank endurance at max AB, minutes                     11.075
+  ok   full tank endurance at military, minutes                   45.797
+  ok   trim for fuel burn
+  ok   trim preserves the fuel load                               1814.4
+  ok   fuel decreases
+  ok   burnt in 60 s at full AB, kg                               310.72
+  ok   mass tracks the fuel                                       8987.9
+  ok   aircraft gets lighter
+  ok   fuel and mass stay finite
+
+== ground effect
+  ok   inert well clear of the ground                                  0
+  ok   no lift change well clear                                       1
+  ok   induced drag falls in ground effect
+  ok   lift rises in ground effect
+  ok   lift increase stays modest                                 1.0535
+  ok   effect strengthens closer to the ground
+  ok   no drag saving at zero lift                                     0
+
+== turbulence
+  ok   off means off                                                   0
+  ok   along-track RMS matches sigma                              2.9454
+  ok   cross-track RMS matches sigma                              3.0851
+  ok   RMS is independent of the step size                        3.0232
+  ok   same seed gives the same gust history
+  ok   severe exceeds light
+
+== crash detection
+  ok   sitting on the wheels is not a crash
+  ok   belly contact with the gear up
+  ok   15 deg of bank still clears
+  ok   30 deg of bank strikes a wingtip
+  ok   12 deg of rotation clears the tail
+  ok   22 deg of rotation strikes the tail
+  ok   9 m/s arrival collapses the gear
+  ok   1.5 m/s arrival is a landing, not a crash
+  ok   touchdown sink rate recorded, m/s                          1.7434
+  ok   beyond ultimate load factor
+  ok   beyond the placarded speed
+  ok   state frozen after a crash                                      0
+  ok   crash has a description
+
+== takeoff
+  ok   gets airborne
+  ok   takeoff roll, m                                            702.35
+  ok   time to liftoff, s                                         13.092
+  ok   lateral deviation during the roll, m                      0.14666
+  ok   climbs away
+  ok   gear retracted                                                  0
+  ok   stays inside the alpha limit throughout
+  ok   state finite after takeoff
+       (roll 702 m, liftoff at 13.1 s, 3651 m after 90 s)
+
+---------------------------------------------
+228 passed, 0 failed
+<end of output>
+Test time =   3.53 sec
+----------------------------------------------------------
+Test Passed.
+"flight" end time: Aug 05 13:41 CST
+"flight" time elapsed: 00:00:03
+----------------------------------------------------------
+
+2/4 Testing: handling
+2/4 Test: handling
+Command: "/Users/zhangyuanhui/Game/build/Debug/handling_test"
+Directory: /Users/zhangyuanhui/Game/build
+"handling" start time: Aug 05 13:41 CST
+Output:
+----------------------------------------------------------
+AFTERBURNER handling qualities
+
+== stick shaping
+  ok   neutral maps to neutral                                 0
+  ok   stop keeps full authority                               1
+  ok   and at the other stop                                  -1
+  ok   half travel gives less than half authority
+  ok   but not so little it is useless
+  ok   monotone across the range
+
+== the stick works in the aircraft frame
+  ok   wings level: pulling climbs, deg                    7.922
+  ok   wings level: pulling does not turn, deg          0.001162
+  ok   45 deg bank: some climb left, deg                   4.301
+  ok   45 deg bank: and a real turn, deg                   8.453
+  ok   90 deg bank: pulling turns the aircraft, deg        11.65
+  ok   90 deg bank: pulling does NOT climb -- lift is horizontal
+  ok   left and right bank mirror each other              -10.26
+  ok   and climb the same either way                       1.796
+
+== authority of a short tap
+  ok   bank change from a 250 ms nudge, deg                3.227
+  ok   precision modifier gives a finer input
+  ok   peak g from a 200 ms pull                           1.359
+  ok   held aft stick still reaches the g limit            8.279
+  ok   centre key zeroes the stick                             0
+
+== rolling to a bank angle and stopping
+  ok   bank when the key came up, deg                      30.55
+  ok   coast after release, deg                            10.71
+  ok   settled bank, deg (aiming for 45)                   41.27
+  ok   bank holds hands-off, deg                          0.5782
+
+== 360 degree aileron roll
+  ok   time rolling through 300 deg, s                     2.183
+  ok   wings-level error after the roll, deg                9.27
+  ok   total roll, deg                                     369.2
+  ok   survives the roll
+
+== loop
+  ok   goes over the top inverted
+  ok   pitch swept through the loop, deg                   370.1
+  ok   height gained at the top, m                          1723
+  ok   slowest point of the loop, m/s                      154.7
+  ok   survives the loop
+  ok   stays inside the alpha limit
+
+== sustained banked turn, flown on trim
+  ok   trim needed to hold the turn                       0.1307
+  ok   turns to the right, as commanded
+  ok   turn rate, deg/s                                    4.466
+  ok   load factor held steady hands-off                  0.1908
+  ok   bank drift over 5 s, deg                            1.397
+  ok   altitude drift over 5 s, m                          74.89
+  ok   survives the turn
+
+---------------------------------------------
+40 passed, 0 failed
+<end of output>
+Test time =   0.35 sec
+----------------------------------------------------------
+Test Passed.
+"handling" end time: Aug 05 13:41 CST
+"handling" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: combat
+3/4 Test: combat
+Command: "/Users/zhangyuanhui/Game/build/Debug/combat_test"
+Directory: /Users/zhangyuanhui/Game/build
+"combat" start time: Aug 05 13:41 CST
+Output:
+----------------------------------------------------------
+AFTERBURNER combat regression
+
+== seeker and launch envelope
+  ok   locks a target on the nose at 3 km
+  ok   off-boresight dead ahead, deg                                   0
+  ok   locks 40 deg off boresight
+  ok   will not lock 55 deg off boresight
+  ok   will not lock behind
+  ok   refuses a shot inside minimum range
+  ok   refuses a shot beyond maximum range
+
+== missile intercept
+  ok   hits a non-manoeuvring target 3 km ahead
+  ok   miss distance, m                                           7.2532
+  ok   time of flight, s                                          10.483
+  ok   hits head-on at 7 km
+  ok   head-on time of flight, s                                  9.1083
+  ok   hits a target crossing at 280 m/s
+  ok   hits a target 1.5 km below
+
+== missile energy and its limits
+  ok   speed at burnout, m/s                                      629.02
+  ok   has bled most of it 15 s later
+  ok   six seconds of turning costs energy a straight run keeps
+       (straight 574 m/s, turning 569 m/s)
+  ok   the endgame turn is harder at 15 km than at 1.5 km
+       (low 111.9 m, high 1336.2 m)
+
+== a missile can be defeated
+  ok   a long shot defended in time is defeated
+  ok   and misses by more than the fuze radius
+  ok   the same defence fails against a shot from 1.8 km
+
+== gravity bias
+  ok   worst sag below the launch altitude, m                          0
+  ok   ballistic altitude after 3 s, m                            3942.7
+
+== flares
+  ok   separation from the aircraft after 2 s, m                   430.7
+  ok   and it has fallen below it
+  ok   still burning at 2 s
+  ok   burnt out by 6 s
+       (no flares 0/20, flares only 6/20, flare+break 16/20, flares from astern 2/20)
+  ok   no flares, no seduction
+  ok   flare AND break beats flaring while flying straight
+  ok   flare and break defeats a good share of shots
+  ok   but never all of them
+  ok   and a flare from directly astern is outshone by the tailpipe
+
+== dynamic launch zone
+       (head-on 18.0/6.1 km, beam 9.6/5.6, tail 5.3/5.3  [Rmax/Rne])
+  ok   head-on Rmax is far larger than the tail chase figure
+  ok   and the beam sits between them
+  ok   the no-escape range is well inside Rmax head-on
+  ok   in a tail chase Rne and Rmax are the same thing            5342.7
+  ok   never advertises a range the seeker will not lock at
+  ok   Rmin head-on, m                                               300
+  ok   a shot inside Rne catches a target that runs
+  ok   a shot well beyond Rmax does not arrive
+
+== bandit roles
+       (slowest / mean angle-off over the run-in / trigger time)
+       aggressor 240 m/s  20 deg  5.3 s
+       energy    250 m/s  23 deg  1.5 s
+       wingman   250 m/s  42 deg  2.3 s
+  ok   the energy fighter never gets as slow as the aggressor does
+  ok   and the aggressor spends far more time on the trigger
+  ok   the wingman spends the run-in pointed somewhere other than at you
+  ok   none of them fly themselves to a standstill
+
+== gun ballistics
+  ok   muzzle speed plus own, m/s                                   1286
+  ok   time of flight to 1 km, s                                   0.975
+  ok   speed at 1 km, m/s                                         841.31
+  ok   drop at 1 km, m                                            4.1105
+  ok   rounds expire, s                                           2.5083
+  ok   dispersion half-cone, milliradians                         5.3478
+
+== swept hit testing
+  ok   a point on the segment is at zero distance                      0
+  ok   and halfway along it                                          0.5
+  ok   offset from the middle of the segment                           3
+  ok   which end-point testing would have called a miss                3
+  ok   clamps behind the start                                         5
+  ok   clamps beyond the end                                           5
+
+== the AI does not fly into the ground
+  ok   survives 40 s of a low chase
+  ok   keeps some height in hand
+       (lowest 149 m, ended at 248 m)
+
+== the AI can convert to a firing position
+  ok   survives the engagement
+  ok   achieves a valid missile shot within 90 s
+  ok   best tracking angle achieved, deg                        0.056948
+       (closest 79 m)
+
+== the AI stays in the world
+  ok   survives
+  ok   furthest it strays from the field, m                        24150
+
+== the arena
+engagement: 1 bandit, skill 80% -- neutral merge
+  bandit 1: aggressor
+  ok   one bandit spawned
+  ok   and it is alive
+  ok   player starts undamaged                                       100
+  ok   with a full missile load
+  ok   the bandit starts in front of the player
+  ok   merge separation, m                                          8000
+  ok   one missile is lethal
+  ok   cannon rounds needed for a kill                              12.5
+  ok   player state finite
+  ok   bandit state finite
+  ok   the AI actually prosecuted the attack
+       (player hp 0, bandit hp 100, kills 0)
+
+---------------------------------------------
+74 passed, 0 failed
+<end of output>
+Test time =  49.34 sec
+----------------------------------------------------------
+Test Passed.
+"combat" end time: Aug 05 13:42 CST
+"combat" time elapsed: 00:00:49
+----------------------------------------------------------
+
+4/4 Testing: touch
+4/4 Test: touch
+Command: "/Users/zhangyuanhui/Game/build/Debug/touch_test"
+Directory: /Users/zhangyuanhui/Game/build
+"touch" start time: Aug 05 13:42 CST
+Output:
+----------------------------------------------------------
+AFTERBURNER on-screen controls
+
+== layout
+  ok   A=1.333  no two buttons overlap
+  ok   A=1.333  every control is on screen
+  ok   A=1.333  clear of the home indicator
+  ok   A=1.333  throttle clear of the left column
+  ok   A=1.333  top row clear of the heading tape
+  ok   A=1.430  no two buttons overlap
+  ok   A=1.430  every control is on screen
+  ok   A=1.430  clear of the home indicator
+  ok   A=1.430  throttle clear of the left column
+  ok   A=1.430  top row clear of the heading tape
+  ok   A=1.500  no two buttons overlap
+  ok   A=1.500  every control is on screen
+  ok   A=1.500  clear of the home indicator
+  ok   A=1.500  throttle clear of the left column
+  ok   A=1.500  top row clear of the heading tape
+  ok   A=1.600  no two buttons overlap
+  ok   A=1.600  every control is on screen
+  ok   A=1.600  clear of the home indicator
+  ok   A=1.600  throttle clear of the left column
+  ok   A=1.600  top row clear of the heading tape
+
+== buttons
+  ok   each button reports exactly itself
+  ok   gun holds while the finger is down
+  ok   the press edge lasts one frame
+  ok   the hold does not
+  ok   sliding off a button releases it
+  ok   release_all drops everything
+
+== stick
+  ok   a thumb in the bare area becomes the stick
+  ok   landing commands nothing                        0.0000
+  ok   landing commands nothing in pitch               0.0000
+  ok   half travel right is half roll                  0.5000
+  ok   full travel up is full pitch                    1.0000
+  ok   beyond the stop stays at the stop               1.0000
+  ok   coming back off the stop is immediate           0.5000
+  ok   lifting off releases the stick
+  ok   and commands nothing                            0.0000
+  ok   a second thumb does not steal the stick         1.0000
+
+== throttle and rudder
+  ok   starts where it was put                         0.4000
+  ok   the lever is grabbed
+  ok   grabbing it does not move it                    0.4000
+  ok   half the track forward is +50 per cent          0.9000
+  ok   it stops at full                                1.0000
+  ok   released
+  ok   a lever stays where it is left                  1.0000
+  ok   the rudder bar is grabbed
+  ok   full right at the right end                     1.0000
+  ok   centred in the middle                           0.0000
+  ok   and has a dead zone around centre               0.0000
+  ok   springs back on release                         0.0000
+
+---------------------------------------------
+48 passed, 0 failed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"touch" end time: Aug 05 13:42 CST
+"touch" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 05 13:42 CST

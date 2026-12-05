@@ -1,0 +1,2178 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/uname"
+      - "/usr/local/bin/uname"
+      - "/System/Cryptexes/App/usr/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Darwin - 22.6.0 - x86_64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Command line invocation:
+          /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild
+      
+      User defaults from command line:
+          IDEPackageSupportUseBuiltinSCM = YES
+      
+      ComputeTargetDependencyGraph
+      warning: Building targets in manual order is deprecated - check "Parallelize build for command-line builds" in the project editor, or set DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING in any of the targets in the current build to suppress this warning
+      note: Target dependency graph (1 target)
+          Target 'CompilerIdC' in project 'CompilerIdC' (no dependencies)
+      
+      GatherProvisioningInputs
+      
+      CreateBuildDescription
+      Build description signature: fdff7d7b13fa3399e87851dbeb479ce2
+      Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/./XCBuildData/fdff7d7b13fa3399e87851dbeb479ce2.xcbuilddata
+      
+      CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.xcodeproj
+          builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+      
+      ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.xcodeproj
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+      
+      CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/EagerLinkingTBDs/Debug
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.xcodeproj
+          builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/EagerLinkingTBDs/Debug
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/DerivedSources/Entitlements.plist (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/DerivedSources/Entitlements.plist
+      
+      ProcessProductPackaging "" /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          
+          Entitlements:
+          
+          {
+          "com.apple.application-identifier" = "";
+          "com.apple.security.get-task-allow" = 1;
+      }
+          
+          builtin-productPackagingUtility -entitlements -format xml -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent
+      
+      ProcessProductPackagingDER /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent.der (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          /usr/bin/derq query -f xml -i /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent.der --raw
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/all-product-headers.yaml (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/all-product-headers.yaml
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-project-headers.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-project-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-own-target-headers.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-own-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-generated-files.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-generated-files.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-all-target-headers.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-all-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-all-non-framework-target-headers.hmap (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-all-non-framework-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CompilerIdC.LinkFileList (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CompilerIdC.LinkFileList
+      
+      CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CMakeCCompilerId.o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CMakeCCompilerId.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -Os -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -g -fvisibility\\=hidden -Wno-sign-conversion -Wno-infinite-recursion -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-semicolon-before-method-body -iquote /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-generated-files.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-own-target-headers.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-all-target-headers.hmap -iquote /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC-project-headers.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CMakeCCompilerId.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CMakeCCompilerId.dia -c /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CMakeCCompilerId.c -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CMakeCCompilerId.o
+      
+      Ld /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC normal (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -Os -L/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CompilerIdC.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CompilerIdC_lto.o -Xlinker -no_adhoc_codesign -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Objects-normal/x86_64/CompilerIdC_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh
+      
+      PhaseScriptExecution Run\\ Script /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          /bin/sh -c /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh
+      GCC_VERSION=com.apple.compilers.llvm.clang.1_0
+      ARCHS=x86_64
+      
+      CodeSign /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          
+          Signing Identity:     "-"
+          
+          /usr/bin/codesign --force --sign - --entitlements /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC.build/Debug/CompilerIdC.build/CompilerIdC.xcent --timestamp\\=none --generate-entitlement-der /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC
+      
+      RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC (in target 'CompilerIdC' from project 'CompilerIdC')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC
+          builtin-RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC
+      
+      warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'CompilerIdC' from project 'CompilerIdC')
+      note: Run script build phase 'Run Script' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'CompilerIdC' from project 'CompilerIdC')
+      ** BUILD SUCCEEDED **
+      
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC"
+      
+      The C compiler identification is AppleClang, found in:
+        /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdC/CompilerIdC
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:323 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting C compiler apple sysroot: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" "-E" "apple-sdk.c"
+        apple-sdk.c:1:10: fatal error: 'AvailabilityMacros.h' file not found
+        #include <AvailabilityMacros.h>
+                 ^~~~~~~~~~~~~~~~~~~~~~
+        # 1 "apple-sdk.c"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 385 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.c" 2
+        
+        1 error generated.
+        
+      No apple sysroot found.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ar"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ar"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RANLIB"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ranlib"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ranlib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_STRIP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "strip"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "ld"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_NM"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nm"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/nm"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJDUMP"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objdump"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/objdump"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_OBJCOPY"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "objcopy"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/objcopy"
+      - "/Users/zhangyuanhui/.rbenv/shims/objcopy"
+      - "/usr/local/bin/objcopy"
+      - "/System/Cryptexes/App/usr/bin/objcopy"
+      - "/usr/bin/objcopy"
+      - "/bin/objcopy"
+      - "/usr/sbin/objcopy"
+      - "/sbin/objcopy"
+      - "/Library/Apple/usr/bin/objcopy"
+      - "/Library/Developer/Panda3D/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/objcopy"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/objcopy"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/objcopy"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_READELF"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "readelf"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/readelf"
+      - "/Users/zhangyuanhui/.rbenv/shims/readelf"
+      - "/usr/local/bin/readelf"
+      - "/System/Cryptexes/App/usr/bin/readelf"
+      - "/usr/bin/readelf"
+      - "/bin/readelf"
+      - "/usr/sbin/readelf"
+      - "/sbin/readelf"
+      - "/Library/Apple/usr/bin/readelf"
+      - "/Library/Developer/Panda3D/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/readelf"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/readelf"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/readelf"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_DLLTOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "dlltool"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dlltool"
+      - "/Users/zhangyuanhui/.rbenv/shims/dlltool"
+      - "/usr/local/bin/dlltool"
+      - "/System/Cryptexes/App/usr/bin/dlltool"
+      - "/usr/bin/dlltool"
+      - "/bin/dlltool"
+      - "/usr/sbin/dlltool"
+      - "/sbin/dlltool"
+      - "/Library/Apple/usr/bin/dlltool"
+      - "/Library/Developer/Panda3D/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/dlltool"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/dlltool"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/dlltool"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_ADDR2LINE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "addr2line"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/addr2line"
+      - "/Users/zhangyuanhui/.rbenv/shims/addr2line"
+      - "/usr/local/bin/addr2line"
+      - "/System/Cryptexes/App/usr/bin/addr2line"
+      - "/usr/bin/addr2line"
+      - "/bin/addr2line"
+      - "/usr/sbin/addr2line"
+      - "/sbin/addr2line"
+      - "/Library/Apple/usr/bin/addr2line"
+      - "/Library/Developer/Panda3D/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/addr2line"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/addr2line"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/addr2line"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeFindBinUtils.cmake:247 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_TAPI"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "tapi"
+    candidate_directories:
+      - "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    found: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/tapi"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:501 (find_file)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:538 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "/usr/local/share/cmake/Modules/"
+    found: "/usr/local/share/cmake/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      Command line invocation:
+          /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild
+      
+      User defaults from command line:
+          IDEPackageSupportUseBuiltinSCM = YES
+      
+      ComputeTargetDependencyGraph
+      warning: Building targets in manual order is deprecated - check "Parallelize build for command-line builds" in the project editor, or set DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING in any of the targets in the current build to suppress this warning
+      note: Target dependency graph (1 target)
+          Target 'CompilerIdCXX' in project 'CompilerIdCXX' (no dependencies)
+      
+      GatherProvisioningInputs
+      
+      CreateBuildDescription
+      Build description signature: b25acf9ea21274f545238380f2eb2f30
+      Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/./XCBuildData/b25acf9ea21274f545238380f2eb2f30.xcbuilddata
+      
+      CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.xcodeproj
+          builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+      
+      ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.xcodeproj
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+      
+      CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/EagerLinkingTBDs/Debug
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.xcodeproj
+          builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/EagerLinkingTBDs/Debug
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/DerivedSources/Entitlements.plist (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/DerivedSources/Entitlements.plist
+      
+      ProcessProductPackaging "" /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          
+          Entitlements:
+          
+          {
+          "com.apple.application-identifier" = "";
+          "com.apple.security.get-task-allow" = 1;
+      }
+          
+          builtin-productPackagingUtility -entitlements -format xml -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent
+      
+      ProcessProductPackagingDER /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent.der (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          /usr/bin/derq query -f xml -i /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent.der --raw
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-project-headers.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-project-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-own-target-headers.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-own-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/all-product-headers.yaml (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/all-product-headers.yaml
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-generated-files.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-generated-files.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-all-target-headers.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-all-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-all-non-framework-target-headers.hmap (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-all-non-framework-target-headers.hmap
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CompilerIdCXX.LinkFileList (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CompilerIdCXX.LinkFileList
+      
+      CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CMakeCXXCompilerId.o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CMakeCXXCompilerId.cpp normal x86_64 c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c++ -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -Os -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -Winvalid-offsetof -g -fvisibility\\=hidden -fvisibility-inlines-hidden -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body -iquote /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-generated-files.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-own-target-headers.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-all-target-headers.hmap -iquote /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX-project-headers.hmap -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CMakeCXXCompilerId.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CMakeCXXCompilerId.dia -c /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CMakeCXXCompilerId.cpp -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CMakeCXXCompilerId.o
+      
+      Ld /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX normal (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -Os -L/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CompilerIdCXX.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CompilerIdCXX_lto.o -Xlinker -no_adhoc_codesign -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Objects-normal/x86_64/CompilerIdCXX_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX
+      
+      WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          write-file /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh
+      
+      PhaseScriptExecution Run\\ Script /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          /bin/sh -c /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/Script-2C8FEB8E15DC1A1A00E56A5D.sh
+      GCC_VERSION=com.apple.compilers.llvm.clang.1_0
+      ARCHS=x86_64
+      
+      CodeSign /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          
+          Signing Identity:     "-"
+          
+          /usr/bin/codesign --force --sign - --entitlements /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX.build/Debug/CompilerIdCXX.build/CompilerIdCXX.xcent --timestamp\\=none --generate-entitlement-der /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX
+      
+      RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+          cd /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX
+          builtin-RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX
+      
+      warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+      note: Run script build phase 'Run Script' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'CompilerIdCXX' from project 'CompilerIdCXX')
+      ** BUILD SUCCEEDED **
+      
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX"
+      
+      The CXX compiler identification is AppleClang, found in:
+        /Users/zhangyuanhui/Game/build/CMakeFiles/4.4.0/CompilerIdCXX/CompilerIdCXX
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerId.cmake:323 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Detecting CXX compiler apple sysroot: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++" "-E" "apple-sdk.cpp"
+        apple-sdk.cpp:1:10: fatal error: 'AvailabilityMacros.h' file not found
+        #include <AvailabilityMacros.h>
+                 ^~~~~~~~~~~~~~~~~~~~~~
+        # 1 "apple-sdk.cpp"
+        # 1 "<built-in>" 1
+        # 1 "<built-in>" 3
+        # 400 "<built-in>" 3
+        # 1 "<command line>" 1
+        # 1 "<built-in>" 2
+        # 1 "apple-sdk.cpp" 2
+        
+        1 error generated.
+        
+      No apple sysroot found.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Platform/Darwin.cmake:66 (find_program)"
+      - "/usr/local/share/cmake/Modules/CMakeSystemSpecificInformation.cmake:32 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_INSTALL_NAME_TOOL"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "install_name_tool"
+    candidate_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+    searched_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/install_name_tool"
+      - "/usr/local/bin/install_name_tool"
+      - "/System/Cryptexes/App/usr/bin/install_name_tool"
+    found: "/usr/bin/install_name_tool"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1"
+      binary: "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "x86_64"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.7"
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1'
+        
+        Run Build Command(s): /usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_306ae
+        Command line invocation:
+            /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_306ae
+        
+        User defaults from command line:
+            HideShellScriptEnvironment = YES
+            IDEPackageSupportUseBuiltinSCM = YES
+        
+        ComputeTargetDependencyGraph
+        note: Building targets in dependency order
+        note: Target dependency graph (1 target)
+            Target 'cmTC_306ae' in project 'CMAKE_TRY_COMPILE' (no dependencies)
+        
+        GatherProvisioningInputs
+        
+        CreateBuildDescription
+        Build description signature: 29ad53b4a2765017e3c6cbcf82587c42
+        Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/XCBuildData/29ad53b4a2765017e3c6cbcf82587c42.xcbuilddata
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build
+        
+        ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug
+        
+        WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1
+            write-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList
+        
+        CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o /usr/local/share/cmake/Modules/CMakeCCompilerABI.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -O0 -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -DCMAKE_INTDIR\\=\\"Debug\\" -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -g -Wno-sign-conversion -Wno-infinite-recursion -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-semicolon-before-method-body -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -v -Wl,-v -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.dia -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o
+        Apple clang version 15.0.0 (clang-1500.1.0.2.5)
+        Target: x86_64-apple-macos13.7
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+        clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.7.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=14.2 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debug-info-kind=standalone -dwarf-version=4 -debugger-tuning=lldb -target-linker-version 1022.1 -v -fcoverage-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0 -dependency-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.d -skip-unused-modulemap-deps -MT dependencies -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -D "CMAKE_INTDIR=\\"Debug\\"" -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -O0 -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -Wdeprecated-declarations -Wno-sign-conversion -Wno-infinite-recursion -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-semicolon-before-method-body -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdebug-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1 -ferror-limit 19 -fmacro-backtrace-limit 0 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fpascal-strings -fmax-type-align=16 -fcommon -fdiagnostics-show-note-include-stack -fasm-blocks -serialize-diagnostic-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.dia -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o -x c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c
+        clang -cc1 version 15.0.0 (clang-1500.1.0.2.5) default target x86_64-apple-darwin22.6.0
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug (framework directory)
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        
+        Ld /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae normal (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -Xlinker -no_deduplicate -v -Wl,-v -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae
+        Apple clang version 15.0.0 (clang-1500.1.0.2.5)
+        Target: x86_64-apple-macos13.7
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug
+        @(#)PROGRAM:ld  PROJECT:dyld-1022.1
+        BUILD 05:26:33 Dec  7 2023
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h
+        will use ld-classic for: armv6 armv7 armv7s arm64_32 i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 15.0.0 (static support for 29, runtime is 29)
+        TAPI support using: Apple TAPI version 15.0.0 (tapi-1500.0.12.8)
+        Library search paths:
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug
+        Framework search paths:
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug
+        
+        RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1
+            builtin-RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae
+        
+        ** BUILD SUCCEEDED **
+        
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:160 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : "x86_64"
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        end of search list found
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        implicit include dirs: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_306ae]
+        ignore line: [Command line invocation:]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_306ae]
+        ignore line: []
+        ignore line: [User defaults from command line:]
+        ignore line: [    HideShellScriptEnvironment = YES]
+        ignore line: [    IDEPackageSupportUseBuiltinSCM = YES]
+        ignore line: []
+        ignore line: [ComputeTargetDependencyGraph]
+        ignore line: [note: Building targets in dependency order]
+        ignore line: [note: Target dependency graph (1 target)]
+        ignore line: [    Target 'cmTC_306ae' in project 'CMAKE_TRY_COMPILE' (no dependencies)]
+        ignore line: []
+        ignore line: [GatherProvisioningInputs]
+        ignore line: []
+        ignore line: [CreateBuildDescription]
+        ignore line: [Build description signature: 29ad53b4a2765017e3c6cbcf82587c42]
+        ignore line: [Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/XCBuildData/29ad53b4a2765017e3c6cbcf82587c42.xcbuilddata]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build]
+        ignore line: []
+        ignore line: [ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug]
+        ignore line: []
+        ignore line: [WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1]
+        ignore line: [    write-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList]
+        ignore line: []
+        ignore line: [CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o /usr/local/share/cmake/Modules/CMakeCCompilerABI.c normal x86_64 c com.apple.compilers.llvm.clang.1_0.compiler (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -O0 -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -DCMAKE_INTDIR\\=\\"Debug\\" -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -g -Wno-sign-conversion -Wno-infinite-recursion -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-semicolon-before-method-body -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -v -Wl -v -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.dia -c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o]
+        ignore line: [Apple clang version 15.0.0 (clang-1500.1.0.2.5)]
+        ignore line: [Target: x86_64-apple-macos13.7]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.7.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCCompilerABI.c -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=14.2 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debug-info-kind=standalone -dwarf-version=4 -debugger-tuning=lldb -target-linker-version 1022.1 -v -fcoverage-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1 -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0 -dependency-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.d -skip-unused-modulemap-deps -MT dependencies -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -D "CMAKE_INTDIR=\\"Debug\\"" -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -O0 -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wpointer-sign -Wno-newline-eof -Wno-implicit-fallthrough -Wdeprecated-declarations -Wno-sign-conversion -Wno-infinite-recursion -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-semicolon-before-method-body -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdebug-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1 -ferror-limit 19 -fmacro-backtrace-limit 0 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fpascal-strings -fmax-type-align=16 -fcommon -fdiagnostics-show-note-include-stack -fasm-blocks -serialize-diagnostic-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.dia -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/CMakeCCompilerABI.o -x c /usr/local/share/cmake/Modules/CMakeCCompilerABI.c]
+        ignore line: [clang -cc1 version 15.0.0 (clang-1500.1.0.2.5) default target x86_64-apple-darwin22.6.0]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/include"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources-normal/x86_64"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources/x86_64"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/DerivedSources"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug (framework directory)]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: []
+        ignore line: [Ld /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae normal (in target 'cmTC_306ae' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -Xlinker -no_deduplicate -v -Wl -v -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae]
+        ignore line: [Apple clang version 15.0.0 (clang-1500.1.0.2.5)]
+        ignore line: [Target: x86_64-apple-macos13.7]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> linker [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld]
+        reduced line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+                  to: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-no_deduplicate] ==> ignore
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [13.7.0] ==> ignore
+          arg [14.2] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk] ==> ignore
+          arg [-O0] ==> ignore
+          arg [-o] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug/cmTC_306ae] ==> ignore
+          arg [-L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+          arg [-reproducible] ==> ignore
+          arg [-filelist] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae.LinkFileList] ==> ignore
+          arg [-object_path_lto] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o] ==> obj [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o]
+          arg [-no_deduplicate] ==> ignore
+          arg [-v] ==> ignore
+          arg [-dependency_info] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_dependency_info.dat] ==> ignore
+          arg [-lSystem] ==> lib [System]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a]
+          arg [-F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> ignore
+        linker tool for 'C': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld 
+        Library search paths: [;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+        Framework search paths: [;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug]
+        remove lib [System]
+        remove lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug], skipping non-system directory
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug], skipping non-system directory
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug], skipping non-system directory
+        collapse framework dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/EagerLinkingTBDs/Debug], skipping non-system directory
+        collapse framework dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/Debug], skipping non-system directory
+        implicit libs: []
+        implicit objs: [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-ov9IQ1/build/cmTC_306ae.build/Debug/Objects-normal/x86_64/cmTC_306ae_lto.o]
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the C compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld  PROJECT:dyld-1022.1
+      BUILD 05:26:33 Dec  7 2023
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h
+      will use ld-classic for: armv6 armv7 armv7s arm64_32 i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 15.0.0 (static support for 29, runtime is 29)
+      TAPI support using: Apple TAPI version 15.0.0 (tapi-1500.0.12.8)
+      Library search paths:
+      Framework search paths:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ"
+      binary: "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_OSX_ARCHITECTURES: "x86_64"
+      CMAKE_OSX_DEPLOYMENT_TARGET: "13.7"
+      CMAKE_OSX_SYSROOT: ""
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: '/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ'
+        
+        Run Build Command(s): /usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_d7703
+        Command line invocation:
+            /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_d7703
+        
+        User defaults from command line:
+            HideShellScriptEnvironment = YES
+            IDEPackageSupportUseBuiltinSCM = YES
+        
+        ComputeTargetDependencyGraph
+        note: Building targets in dependency order
+        note: Target dependency graph (1 target)
+            Target 'cmTC_d7703' in project 'CMAKE_TRY_COMPILE' (no dependencies)
+        
+        GatherProvisioningInputs
+        
+        CreateBuildDescription
+        Build description signature: 6d103c35a08ab043c856b67aa517a8a7
+        Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/XCBuildData/6d103c35a08ab043c856b67aa517a8a7.xcbuilddata
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build
+        
+        ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache
+        
+        CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj
+            builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug
+        
+        WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ
+            write-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList
+        
+        CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp normal x86_64 c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c++ -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -O0 -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -DCMAKE_INTDIR\\=\\"Debug\\" -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -Winvalid-offsetof -g -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -v -Wl,-v -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.dia -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o
+        Apple clang version 15.0.0 (clang-1500.1.0.2.5)
+        Target: x86_64-apple-macos13.7
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+        clang: warning: -Wl,-v: 'linker' input unused [-Wunused-command-line-argument]
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.7.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=14.2 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debug-info-kind=standalone -dwarf-version=4 -debugger-tuning=lldb -target-linker-version 1022.1 -v -fcoverage-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0 -dependency-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.d -skip-unused-modulemap-deps -MT dependencies -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -D "CMAKE_INTDIR=\\"Debug\\"" -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -O0 -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -Wdeprecated-declarations -Winvalid-offsetof -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -fdebug-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ -ferror-limit 19 -fmacro-backtrace-limit 0 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fcxx-exceptions -fexceptions -fpascal-strings -fmax-type-align=16 -fcommon -fdiagnostics-show-note-include-stack -fasm-blocks -serialize-diagnostic-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.dia -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp
+        clang -cc1 version 15.0.0 (clang-1500.1.0.2.5) default target x86_64-apple-darwin22.6.0
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64"
+        ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include"
+        ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        #include "..." search starts here:
+        #include <...> search starts here:
+         /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug (framework directory)
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include
+         /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include
+         /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks (framework directory)
+        End of search list.
+        
+        Ld /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 normal (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ
+            /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -Xlinker -no_deduplicate -v -Wl,-v -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703
+        Apple clang version 15.0.0 (clang-1500.1.0.2.5)
+        Target: x86_64-apple-macos13.7
+        Thread model: posix
+        InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin
+         "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug
+        @(#)PROGRAM:ld  PROJECT:dyld-1022.1
+        BUILD 05:26:33 Dec  7 2023
+        configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h
+        will use ld-classic for: armv6 armv7 armv7s arm64_32 i386 armv6m armv7k armv7m armv7em
+        LTO support using: LLVM version 15.0.0 (static support for 29, runtime is 29)
+        TAPI support using: Apple TAPI version 15.0.0 (tapi-1500.0.12.8)
+        Library search paths:
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug
+        Framework search paths:
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug
+        	/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug
+        
+        RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')
+            cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ
+            builtin-RegisterExecutionPolicyException /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703
+        
+        ** BUILD SUCCEEDED **
+        
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:160 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Effective list of requested architectures (possibly empty)  : "x86_64"
+      Effective list of architectures found in the ABI info binary: "x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:255 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit include dir info: rv=done
+        found start of include info
+        found start of implicit include info
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+          add: [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        end of search list found
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+        collapse include dir [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include] ==> [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        implicit include dirs: [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include;/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include;/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)))("|,| |$)]
+        ignore line: [Change Dir: '/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ']
+        ignore line: []
+        ignore line: [Run Build Command(s): /usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_d7703]
+        ignore line: [Command line invocation:]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project CMAKE_TRY_COMPILE.xcodeproj build -configuration Debug -parallelizeTargets -hideShellScriptEnvironment -target cmTC_d7703]
+        ignore line: []
+        ignore line: [User defaults from command line:]
+        ignore line: [    HideShellScriptEnvironment = YES]
+        ignore line: [    IDEPackageSupportUseBuiltinSCM = YES]
+        ignore line: []
+        ignore line: [ComputeTargetDependencyGraph]
+        ignore line: [note: Building targets in dependency order]
+        ignore line: [note: Target dependency graph (1 target)]
+        ignore line: [    Target 'cmTC_d7703' in project 'CMAKE_TRY_COMPILE' (no dependencies)]
+        ignore line: []
+        ignore line: [GatherProvisioningInputs]
+        ignore line: []
+        ignore line: [CreateBuildDescription]
+        ignore line: [Build description signature: 6d103c35a08ab043c856b67aa517a8a7]
+        ignore line: [Build description path: /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/XCBuildData/6d103c35a08ab043c856b67aa517a8a7.xcbuilddata]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build]
+        ignore line: []
+        ignore line: [ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -o /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache]
+        ignore line: []
+        ignore line: [CreateBuildDirectory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/CMAKE_TRY_COMPILE.xcodeproj]
+        ignore line: [    builtin-create-build-directory /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug]
+        ignore line: []
+        ignore line: [WriteAuxiliaryFile /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ]
+        ignore line: [    write-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList]
+        ignore line: []
+        ignore line: [CompileC /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp normal x86_64 c++ com.apple.compilers.llvm.clang.1_0.compiler (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -x c++ -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -target x86_64-apple-macos13.7 -fmessage-length\\=0 -fdiagnostics-show-note-include-stack -fmacro-backtrace-limit\\=0 -fno-color-diagnostics -Wno-trigraphs -fpascal-strings -O0 -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -DCMAKE_INTDIR\\=\\"Debug\\" -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -fasm-blocks -fstrict-aliasing -Wdeprecated-declarations -Winvalid-offsetof -g -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64 -I/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -v -Wl -v -MMD -MT dependencies -MF /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.d --serialize-diagnostics /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.dia -c /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o]
+        ignore line: [Apple clang version 15.0.0 (clang-1500.1.0.2.5)]
+        ignore line: [Target: x86_64-apple-macos13.7]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        ignore line: [clang: warning: -Wl -v: 'linker' input unused [-Wunused-command-line-argument]]
+        ignore line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang" -cc1 -triple x86_64-apple-macosx13.7.0 -Wundef-prefix=TARGET_OS_ -Wdeprecated-objc-isa-usage -Werror=deprecated-objc-isa-usage -Werror=implicit-function-declaration -emit-obj -mrelax-all --mrelax-relocations -disable-free -clear-ast-before-backend -disable-llvm-verifier -discard-value-names -main-file-name CMakeCXXCompilerABI.cpp -mrelocation-model pic -pic-level 2 -mframe-pointer=all -fno-strict-return -ffp-contract=on -fno-rounding-math -funwind-tables=2 -target-sdk-version=14.2 -fvisibility-inlines-hidden-static-local-var -target-cpu penryn -tune-cpu generic -mllvm -treat-scalable-fixed-error-as-warning -debug-info-kind=standalone -dwarf-version=4 -debugger-tuning=lldb -target-linker-version 1022.1 -v -fcoverage-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0 -dependency-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.d -skip-unused-modulemap-deps -MT dependencies -ivfsstatcache /var/folders/sn/11vn8clj3k14xhklg1xqt54h0000gp/C/com.apple.DeveloperTools/15.2-15C500b/Xcode/SDKStatCaches.noindex/macosx14.2-23C53-df0db8920d7ae99241a1bc0f08d2dced.sdkstatcache -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -D "CMAKE_INTDIR=\\"Debug\\"" -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64 -I /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1 -internal-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include -internal-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include -internal-externc-isystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include -O0 -Wno-trigraphs -Wno-missing-field-initializers -Wno-missing-prototypes -Wno-return-type -Wno-non-virtual-dtor -Wno-overloaded-virtual -Wno-exit-time-destructors -Wno-missing-braces -Wparentheses -Wswitch -Wno-unused-function -Wno-unused-label -Wno-unused-parameter -Wno-unused-variable -Wunused-value -Wno-empty-body -Wno-uninitialized -Wno-unknown-pragmas -Wno-shadow -Wno-four-char-constants -Wno-conversion -Wno-constant-conversion -Wno-int-conversion -Wno-bool-conversion -Wno-enum-conversion -Wno-float-conversion -Wno-non-literal-null-conversion -Wno-objc-literal-conversion -Wshorten-64-to-32 -Wno-newline-eof -Wno-c++11-extensions -Wno-implicit-fallthrough -Wdeprecated-declarations -Winvalid-offsetof -Wno-sign-conversion -Wno-infinite-recursion -Wno-move -Wno-comma -Wno-block-capture-autoreleasing -Wno-strict-prototypes -Wno-range-loop-analysis -Wno-semicolon-before-method-body -Wno-reorder-init-list -Wno-implicit-int-float-conversion -Wno-c99-designator -Wno-final-dtor-non-final-class -Wno-extra-semi-stmt -Wno-misleading-indentation -Wno-quoted-include-in-framework-header -Wno-implicit-fallthrough -Wno-enum-enum-conversion -Wno-enum-float-conversion -Wno-elaborated-enum-base -Wno-reserved-identifier -Wno-gnu-folding-constant -fdeprecated-macro -fdebug-compilation-dir=/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ -ferror-limit 19 -fmacro-backtrace-limit 0 -stack-protector 1 -fstack-check -mdarwin-stkchk-strong-link -fblocks -fencode-extended-block-signature -fregister-global-dtors-with-atexit -fgnuc-version=4.2.1 -fno-cxx-modules -fcxx-exceptions -fexceptions -fpascal-strings -fmax-type-align=16 -fcommon -fdiagnostics-show-note-include-stack -fasm-blocks -serialize-diagnostic-file /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.dia -clang-vendor-feature=+disableNonDependentMemberExprInCurrentInstantiation -fno-odr-hash-protocols -clang-vendor-feature=+enableAggressiveVLAFolding -clang-vendor-feature=+revert09abecef7bbf -clang-vendor-feature=+thisNoAlignAttr -clang-vendor-feature=+thisNoNullAttr -mllvm -disable-aligned-alloc-awareness=1 -D__GCC_HAVE_DWARF2_CFI_ASM=1 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/CMakeCXXCompilerABI.o -x c++ /usr/local/share/cmake/Modules/CMakeCXXCompilerABI.cpp]
+        ignore line: [clang -cc1 version 15.0.0 (clang-1500.1.0.2.5) default target x86_64-apple-darwin22.6.0]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/include"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources-normal/x86_64"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources/x86_64"]
+        ignore line: [ignoring nonexistent directory "/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/DerivedSources"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/local/include"]
+        ignore line: [ignoring nonexistent directory "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"]
+        ignore line: [#include "..." search starts here:]
+        ignore line: [#include <...> search starts here:]
+        ignore line: [ /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug (framework directory)]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/c++/v1]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/include]
+        ignore line: [ /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks (framework directory)]
+        ignore line: [End of search list.]
+        ignore line: []
+        ignore line: [Ld /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 normal (in target 'cmTC_d7703' from project 'CMAKE_TRY_COMPILE')]
+        ignore line: [    cd /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ]
+        ignore line: [    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ -Xlinker -reproducible -target x86_64-apple-macos13.7 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -Xlinker -object_path_lto -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -Xlinker -no_deduplicate -v -Wl -v -Xlinker -dependency_info -Xlinker /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703]
+        ignore line: [Apple clang version 15.0.0 (clang-1500.1.0.2.5)]
+        ignore line: [Target: x86_64-apple-macos13.7]
+        ignore line: [Thread model: posix]
+        ignore line: [InstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> linker [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld]
+        reduced line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+                  to: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+        link line: [ "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" -demangle -lto_library /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib -no_deduplicate -dynamic -arch x86_64 -platform_version macos 13.7.0 14.2 -syslibroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk -O0 -o /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703 -L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug -reproducible -filelist /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList -object_path_lto /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o -no_deduplicate -v -dependency_info /Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat -lc++ -lSystem /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a -F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld] ==> ignore
+          arg [-demangle] ==> ignore
+          arg [-lto_library] ==> ignore, skip following value
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/libLTO.dylib] ==> skip value of -lto_library
+          arg [-no_deduplicate] ==> ignore
+          arg [-dynamic] ==> ignore
+          arg [-arch] ==> ignore
+          arg [x86_64] ==> ignore
+          arg [-platform_version] ==> ignore
+          arg [macos] ==> ignore
+          arg [13.7.0] ==> ignore
+          arg [14.2] ==> ignore
+          arg [-syslibroot] ==> ignore
+          arg [/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk] ==> ignore
+          arg [-O0] ==> ignore
+          arg [-o] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug/cmTC_d7703] ==> ignore
+          arg [-L/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+          arg [-reproducible] ==> ignore
+          arg [-filelist] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703.LinkFileList] ==> ignore
+          arg [-object_path_lto] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o] ==> obj [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o]
+          arg [-no_deduplicate] ==> ignore
+          arg [-v] ==> ignore
+          arg [-dependency_info] ==> ignore
+          arg [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_dependency_info.dat] ==> ignore
+          arg [-lc++] ==> lib [c++]
+          arg [-lSystem] ==> lib [System]
+          arg [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a] ==> lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a]
+          arg [-F/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> ignore
+        linker tool for 'CXX': /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld 
+        Library search paths: [;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+        Framework search paths: [;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug;/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug]
+        remove lib [System]
+        remove lib [/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/clang/15.0.0/lib/darwin/libclang_rt.osx.a]
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug], skipping non-system directory
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug], skipping non-system directory
+        collapse library dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug], skipping non-system directory
+        collapse framework dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/EagerLinkingTBDs/Debug], skipping non-system directory
+        collapse framework dir [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug] ==> [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/Debug], skipping non-system directory
+        implicit libs: [c++]
+        implicit objs: [/Users/zhangyuanhui/Game/build/CMakeFiles/CMakeScratch/TryCompile-Ln7YPZ/build/cmTC_d7703.build/Debug/Objects-normal/x86_64/cmTC_d7703_lto.o]
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "/usr/local/share/cmake/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "/usr/local/share/cmake/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld" "-v"
+      @(#)PROGRAM:ld  PROJECT:dyld-1022.1
+      BUILD 05:26:33 Dec  7 2023
+      configured to support archs: armv6 armv7 armv7s arm64 arm64e arm64_32 i386 x86_64 x86_64h
+      will use ld-classic for: armv6 armv7 armv7s arm64_32 i386 armv6m armv7k armv7m armv7em
+      LTO support using: LLVM version 15.0.0 (static support for 29, runtime is 29)
+      TAPI support using: Apple TAPI version 15.0.0 (tapi-1500.0.12.8)
+      Library search paths:
+      Framework search paths:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:517 (find_program)"
+      - "CMakeLists.txt:17 (find_package)"
+    mode: "program"
+    variable: "PKG_CONFIG_EXECUTABLE"
+    description: "pkg-config executable"
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "pkg-config"
+      - "pkgconf"
+    candidate_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/bin/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/sbin/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+      - "/sw/bin/"
+      - "/sw/sbin/"
+      - "/sw/"
+      - "/opt/local/bin/"
+      - "/opt/local/sbin/"
+      - "/opt/local/"
+      - "/Applications/"
+      - "/Applications/Xcode.app/Contents/Applications/"
+      - "/Applications/Xcode.app/Contents/Developer/Applications/"
+    searched_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/pkg-config"
+      - "/Users/zhangyuanhui/.rbenv/shims/pkgconf"
+    found: "/usr/local/bin/pkg-config"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_APPBUNDLE_PATH:
+        - "/Applications"
+        - "/Applications/Xcode.app/Contents/Applications"
+        - "/Applications/Xcode.app/Contents/Developer/Applications"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:18 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_SDL2_SDL2main"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "SDL2main"
+    candidate_directories:
+      - "/usr/local/lib/"
+    found: "/usr/local/lib/libSDL2main.a"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:761 (find_library)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:811 (_pkg_find_libs)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:1149 (_pkg_recalculate)"
+      - "/usr/local/share/cmake/Modules/FindPkgConfig.cmake:1166 (_pkg_check_modules_internal)"
+      - "CMakeLists.txt:18 (pkg_check_modules)"
+    mode: "library"
+    variable: "pkgcfg_lib_SDL2_SDL2"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "SDL2"
+    candidate_directories:
+      - "/usr/local/lib/"
+    found: "/usr/local/lib/libSDL2.dylib"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:20 (find_path)"
+    mode: "path"
+    variable: "CGLM_INCLUDE_DIR"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "cglm/cglm.h"
+    candidate_directories:
+      - "/usr/local/include/"
+      - "/opt/homebrew/include/"
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/"
+      - "/usr/local/include/"
+      - "/usr/local/"
+      - "/usr/include/"
+      - "/usr/"
+      - "/include/"
+      - "/usr/X11R6/include/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/include/"
+      - "/usr/pkg/"
+      - "/opt/include/"
+      - "/opt/"
+      - "/sw/include/"
+      - "/sw/"
+      - "/opt/local/include/"
+      - "/opt/local/"
+      - "/usr/include/X11/"
+      - "/Users/zhangyuanhui/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/Network/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    searched_directories:
+      - "/usr/local/include/cglm.framework/Headers/cglm.h"
+      - "/opt/homebrew/include/cglm.framework/Headers/cglm.h"
+      - "/Users/zhangyuanhui/.rbenv/shims/cglm.framework/Headers/cglm.h"
+      - "/usr/local/bin/cglm.framework/Headers/cglm.h"
+      - "/System/Cryptexes/App/usr/bin/cglm.framework/Headers/cglm.h"
+      - "/usr/bin/cglm.framework/Headers/cglm.h"
+      - "/bin/cglm.framework/Headers/cglm.h"
+      - "/usr/sbin/cglm.framework/Headers/cglm.h"
+      - "/sbin/cglm.framework/Headers/cglm.h"
+      - "/Library/Apple/usr/bin/cglm.framework/Headers/cglm.h"
+      - "/Library/Developer/Panda3D/bin/cglm.framework/Headers/cglm.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin/cglm.framework/Headers/cglm.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin/cglm.framework/Headers/cglm.h"
+      - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin/cglm.framework/Headers/cglm.h"
+      - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/include/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/cglm.framework/Headers/cglm.h"
+      - "/usr/local/include/cglm.framework/Headers/cglm.h"
+      - "/usr/local/cglm.framework/Headers/cglm.h"
+      - "/usr/include/cglm.framework/Headers/cglm.h"
+      - "/usr/cglm.framework/Headers/cglm.h"
+      - "/include/cglm.framework/Headers/cglm.h"
+      - "/usr/X11R6/include/cglm.framework/Headers/cglm.h"
+      - "/usr/X11R6/cglm.framework/Headers/cglm.h"
+      - "/usr/pkg/include/cglm.framework/Headers/cglm.h"
+      - "/usr/pkg/cglm.framework/Headers/cglm.h"
+      - "/opt/include/cglm.framework/Headers/cglm.h"
+      - "/opt/cglm.framework/Headers/cglm.h"
+      - "/sw/include/cglm.framework/Headers/cglm.h"
+      - "/sw/cglm.framework/Headers/cglm.h"
+      - "/opt/local/include/cglm.framework/Headers/cglm.h"
+      - "/opt/local/cglm.framework/Headers/cglm.h"
+      - "/usr/include/X11/cglm.framework/Headers/cglm.h"
+      - "/Users/zhangyuanhui/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/Network/Library/Frameworks/cglm.framework/Headers/cglm.h"
+      - "/System/Library/Frameworks/cglm.framework/Headers/cglm.h"
+    found: "/usr/local/include/"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_INCLUDE_PATH:
+        - "/usr/include/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "CMakeLists.txt:22 (find_library)"
+    mode: "library"
+    variable: "FW_OPENGL"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "FIRST"
+      SearchAppBundle: "FIRST"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "OpenGL"
+    candidate_directories:
+      - "/Users/zhangyuanhui/.rbenv/shims/"
+      - "/usr/local/bin/"
+      - "/System/Cryptexes/App/usr/bin/"
+      - "/usr/bin/"
+      - "/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/Library/Apple/usr/bin/"
+      - "/Library/Developer/Panda3D/bin/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/lib/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/opt/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks/"
+      - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/"
+      - "/Library/Frameworks/"
+      - "/System/Library/Frameworks/"
+    found: "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks/OpenGL.framework"
+    search_context:
+      ENV{PATH}:
+        - "/Users/zhangyuanhui/.rbenv/shims"
+        - "/usr/local/bin"
+        - "/System/Cryptexes/App/usr/bin"
+        - "/usr/bin"
+        - "/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/Library/Apple/usr/bin"
+        - "//Library/Developer/Panda3D/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin"
+        - "/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin"
+        - "/Users/zhangyuanhui/Library/Application Support/Claude/local-agent-mode-sessions/skills-plugin/f29412f4-39eb-402d-be3d-92fe35315bb7/d2a4ea27-e7f3-4b0d-a9da-d040d2bb41e0/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/usr"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr/local"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+        - "/sw"
+        - "/opt/local"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+      CMAKE_SYSTEM_FRAMEWORK_PATH:
+        - "~/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/Network/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.2.sdk/System/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks"
+        - "/Applications/Xcode.app/Contents/Developer/Library/Frameworks"
+        - "/Library/Frameworks"
+        - "/Network/Library/Frameworks"
+        - "/System/Library/Frameworks"
+...
